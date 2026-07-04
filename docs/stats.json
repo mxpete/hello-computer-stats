@@ -1,0 +1,5224 @@
+{
+  "aggregates": {
+    "total_issues": 292,
+    "date_range": {
+      "first": "2019-11-09T18:25:50+00:00",
+      "last": "2026-06-28T14:00:45+01:00"
+    },
+    "word_count": {
+      "min": 110,
+      "max": 3685,
+      "avg": 1001,
+      "total": 292372
+    },
+    "avg_reading_time_minutes": 4.6,
+    "publishing_gaps_days": {
+      "avg": 7.8,
+      "max": 43,
+      "longest_gap_ended": "2026-06-28T14:00:45+01:00"
+    },
+    "top_tags": [
+      [
+        "HelloComputer",
+        292
+      ],
+      [
+        "Autism",
+        82
+      ],
+      [
+        "anxiety",
+        61
+      ],
+      [
+        "adhd",
+        33
+      ],
+      [
+        "non-binary",
+        31
+      ],
+      [
+        "mental health",
+        30
+      ],
+      [
+        "swimming",
+        26
+      ],
+      [
+        "depression",
+        26
+      ],
+      [
+        "autistic",
+        19
+      ],
+      [
+        "Newsletter",
+        17
+      ]
+    ],
+    "generated_at": "2026-07-04T13:32:11.047978+00:00"
+  },
+  "issues": [
+    {
+      "id": "66019ec62787e90001ad3e6f",
+      "title": "10 Write",
+      "slug": "10-write",
+      "url": "https://pete.news/hellocomputer/10-write/",
+      "published_at": "2019-11-09T18:25:50.000+00:00",
+      "word_count": 689,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer"
+      ],
+      "link_count": 13,
+      "image_count": 2,
+      "flesch_reading_ease": 76.2
+    },
+    {
+      "id": "66019ec62787e90001ad3e71",
+      "title": "TDOR",
+      "slug": "tdor",
+      "url": "https://pete.news/hellocomputer/tdor/",
+      "published_at": "2019-11-23T15:15:49.000+00:00",
+      "word_count": 702,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "gender",
+        "LGBTQ+"
+      ],
+      "link_count": 15,
+      "image_count": 3,
+      "flesch_reading_ease": 76.7
+    },
+    {
+      "id": "66019ec62787e90001ad3e72",
+      "title": "Questioning Christmas",
+      "slug": "questioning-christmas",
+      "url": "https://pete.news/hellocomputer/questioning-christmas/",
+      "published_at": "2019-11-30T22:01:46.000+00:00",
+      "word_count": 881,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "christmas"
+      ],
+      "link_count": 5,
+      "image_count": 5,
+      "flesch_reading_ease": 74.7
+    },
+    {
+      "id": "66019ec62787e90001ad3e73",
+      "title": "Being right",
+      "slug": "being-right",
+      "url": "https://pete.news/hellocomputer/being-right/",
+      "published_at": "2019-12-06T18:51:23.000+00:00",
+      "word_count": 1042,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Autism"
+      ],
+      "link_count": 15,
+      "image_count": 6,
+      "flesch_reading_ease": 76.3
+    },
+    {
+      "id": "66019ec62787e90001ad3e74",
+      "title": "Hugs",
+      "slug": "hugs",
+      "url": "https://pete.news/hellocomputer/hugs/",
+      "published_at": "2019-12-13T17:09:39.000+00:00",
+      "word_count": 644,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Autism"
+      ],
+      "link_count": 16,
+      "image_count": 5,
+      "flesch_reading_ease": 78.1
+    },
+    {
+      "id": "66019ec62787e90001ad3e75",
+      "title": "Communication",
+      "slug": "communication",
+      "url": "https://pete.news/hellocomputer/communication/",
+      "published_at": "2019-12-20T14:00:21.000+00:00",
+      "word_count": 1035,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "social media"
+      ],
+      "link_count": 11,
+      "image_count": 5,
+      "flesch_reading_ease": 67.7
+    },
+    {
+      "id": "66019ec62787e90001ad3e76",
+      "title": "Christmas complexity",
+      "slug": "christmas-complexity",
+      "url": "https://pete.news/hellocomputer/christmas-complexity/",
+      "published_at": "2019-12-27T13:35:50.000+00:00",
+      "word_count": 464,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "christmas"
+      ],
+      "link_count": 7,
+      "image_count": 2,
+      "flesch_reading_ease": 70.0
+    },
+    {
+      "id": "66019ec62787e90001ad3e77",
+      "title": "The Netherlands",
+      "slug": "netherlands",
+      "url": "https://pete.news/hellocomputer/netherlands/",
+      "published_at": "2020-01-03T15:14:19.000+00:00",
+      "word_count": 1279,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "photography"
+      ],
+      "link_count": 2,
+      "image_count": 9,
+      "flesch_reading_ease": 78.2
+    },
+    {
+      "id": "66019ec62787e90001ad3e78",
+      "title": "The shadows",
+      "slug": "the-shadows",
+      "url": "https://pete.news/hellocomputer/the-shadows/",
+      "published_at": "2020-01-10T14:59:48.000+00:00",
+      "word_count": 528,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "photography"
+      ],
+      "link_count": 5,
+      "image_count": 9,
+      "flesch_reading_ease": 72.9
+    },
+    {
+      "id": "66019ec62787e90001ad3e79",
+      "title": "Worry dipping",
+      "slug": "worry-dipping",
+      "url": "https://pete.news/hellocomputer/worry-dipping/",
+      "published_at": "2020-01-17T21:59:52.000+00:00",
+      "word_count": 609,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "Autism",
+        "swimming"
+      ],
+      "link_count": 3,
+      "image_count": 2,
+      "flesch_reading_ease": 82.1
+    },
+    {
+      "id": "66019ec62787e90001ad3e7a",
+      "title": "First cold water dip",
+      "slug": "first-cold-water-dip",
+      "url": "https://pete.news/hellocomputer/first-cold-water-dip/",
+      "published_at": "2020-01-24T18:15:34.000+00:00",
+      "word_count": 1857,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "swimming"
+      ],
+      "link_count": 0,
+      "image_count": 4,
+      "flesch_reading_ease": 85.5
+    },
+    {
+      "id": "66019ec62787e90001ad3e7b",
+      "title": "Europe is the best",
+      "slug": "europe-is-the-best",
+      "url": "https://pete.news/hellocomputer/europe-is-the-best/",
+      "published_at": "2020-01-31T17:31:01.000+00:00",
+      "word_count": 374,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer"
+      ],
+      "link_count": 3,
+      "image_count": 13,
+      "flesch_reading_ease": 71.2
+    },
+    {
+      "id": "66019ec62787e90001ad3e7c",
+      "title": "Photographer anxiety",
+      "slug": "photographer-anxiety",
+      "url": "https://pete.news/hellocomputer/photographer-anxiety/",
+      "published_at": "2020-02-14T21:56:05.000+00:00",
+      "word_count": 1786,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "photography"
+      ],
+      "link_count": 5,
+      "image_count": 13,
+      "flesch_reading_ease": 82.6
+    },
+    {
+      "id": "66019ec62787e90001ad3e7d",
+      "title": "Catastrophising",
+      "slug": "catastrophising",
+      "url": "https://pete.news/hellocomputer/catastrophising/",
+      "published_at": "2020-02-21T15:32:37.000+00:00",
+      "word_count": 1345,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "catastrophising",
+        "depression",
+        "mental health"
+      ],
+      "link_count": 4,
+      "image_count": 6,
+      "flesch_reading_ease": 82.3
+    },
+    {
+      "id": "66019ec62787e90001ad3e7e",
+      "title": "Working towards something",
+      "slug": "working-towards-something",
+      "url": "https://pete.news/hellocomputer/working-towards-something/",
+      "published_at": "2020-02-28T19:32:18.000+00:00",
+      "word_count": 497,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "exercise",
+        "swimming"
+      ],
+      "link_count": 4,
+      "image_count": 10,
+      "flesch_reading_ease": 79.2
+    },
+    {
+      "id": "66019ec62787e90001ad3e7f",
+      "title": "Running and depression",
+      "slug": "running-and-depression",
+      "url": "https://pete.news/hellocomputer/running-and-depression/",
+      "published_at": "2020-03-06T22:35:52.000+00:00",
+      "word_count": 977,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "depression",
+        "exercise"
+      ],
+      "link_count": 3,
+      "image_count": 10,
+      "flesch_reading_ease": 82.0
+    },
+    {
+      "id": "66019ec62787e90001ad3e80",
+      "title": "Anxious as hell",
+      "slug": "anxious-as-hell",
+      "url": "https://pete.news/hellocomputer/anxious-as-hell/",
+      "published_at": "2020-03-13T22:45:35.000+00:00",
+      "word_count": 679,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "anxiety"
+      ],
+      "link_count": 10,
+      "image_count": 11,
+      "flesch_reading_ease": 69.8
+    },
+    {
+      "id": "66019ec62787e90001ad3e81",
+      "title": "On edge",
+      "slug": "on-edge",
+      "url": "https://pete.news/hellocomputer/on-edge/",
+      "published_at": "2020-03-20T17:09:32.000+00:00",
+      "word_count": 710,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "anxiety"
+      ],
+      "link_count": 9,
+      "image_count": 18,
+      "flesch_reading_ease": 82.8
+    },
+    {
+      "id": "66019ec62787e90001ad3e82",
+      "title": "The world is now experience life with anxiety.",
+      "slug": "the-world-now-has-anxiety",
+      "url": "https://pete.news/hellocomputer/the-world-now-has-anxiety/",
+      "published_at": "2020-03-27T16:54:01.000+00:00",
+      "word_count": 481,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "pandemic"
+      ],
+      "link_count": 11,
+      "image_count": 10,
+      "flesch_reading_ease": 68.8
+    },
+    {
+      "id": "66019ec62787e90001ad3e83",
+      "title": "Failed",
+      "slug": "failed",
+      "url": "https://pete.news/hellocomputer/failed/",
+      "published_at": "2020-04-03T19:20:58.000+01:00",
+      "word_count": 932,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "depression",
+        "mental health"
+      ],
+      "link_count": 14,
+      "image_count": 9,
+      "flesch_reading_ease": 72.7
+    },
+    {
+      "id": "66019ec62787e90001ad3e84",
+      "title": "Nervous breakdown",
+      "slug": "nervous-breakdown",
+      "url": "https://pete.news/hellocomputer/nervous-breakdown/",
+      "published_at": "2020-04-10T16:39:36.000+01:00",
+      "word_count": 537,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "nervous breakdown"
+      ],
+      "link_count": 17,
+      "image_count": 7,
+      "flesch_reading_ease": 66.7
+    },
+    {
+      "id": "66019ec62787e90001ad3e85",
+      "title": "Connection",
+      "slug": "connection",
+      "url": "https://pete.news/hellocomputer/connection/",
+      "published_at": "2020-04-17T15:17:41.000+01:00",
+      "word_count": 1174,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "community",
+        "mental health"
+      ],
+      "link_count": 10,
+      "image_count": 7,
+      "flesch_reading_ease": 75.0
+    },
+    {
+      "id": "66019ec62787e90001ad3e86",
+      "title": "Can I be ok?",
+      "slug": "can-i-be-ok",
+      "url": "https://pete.news/hellocomputer/can-i-be-ok/",
+      "published_at": "2020-04-24T17:48:14.000+01:00",
+      "word_count": 503,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "depression",
+        "mental health"
+      ],
+      "link_count": 5,
+      "image_count": 10,
+      "flesch_reading_ease": 78.7
+    },
+    {
+      "id": "66019ec62787e90001ad3e87",
+      "title": "No stress",
+      "slug": "no-stress",
+      "url": "https://pete.news/hellocomputer/no-stress/",
+      "published_at": "2020-05-01T18:18:29.000+01:00",
+      "word_count": 1036,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "Autism",
+        "pandemic",
+        "stress"
+      ],
+      "link_count": 5,
+      "image_count": 11,
+      "flesch_reading_ease": 77.4
+    },
+    {
+      "id": "66019ec62787e90001ad3e88",
+      "title": "Am I ok?",
+      "slug": "am-i-ok",
+      "url": "https://pete.news/hellocomputer/am-i-ok/",
+      "published_at": "2020-05-08T19:13:58.000+01:00",
+      "word_count": 888,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "depression",
+        "mental health"
+      ],
+      "link_count": 9,
+      "image_count": 10,
+      "flesch_reading_ease": 85.3
+    },
+    {
+      "id": "66019ec62787e90001ad3e89",
+      "title": "Stress",
+      "slug": "stress",
+      "url": "https://pete.news/hellocomputer/stress/",
+      "published_at": "2020-05-15T19:47:09.000+01:00",
+      "word_count": 614,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "mental health",
+        "stress"
+      ],
+      "link_count": 10,
+      "image_count": 5,
+      "flesch_reading_ease": 76.3
+    },
+    {
+      "id": "66019ec62787e90001ad3e8a",
+      "title": "Autistic lockdown mental health",
+      "slug": "autistic-lockdown-mental-health",
+      "url": "https://pete.news/hellocomputer/autistic-lockdown-mental-health/",
+      "published_at": "2020-05-22T15:32:03.000+01:00",
+      "word_count": 1338,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "mental health"
+      ],
+      "link_count": 9,
+      "image_count": 5,
+      "flesch_reading_ease": 76.4
+    },
+    {
+      "id": "66019ec62787e90001ad3e8b",
+      "title": "Slowly being human",
+      "slug": "slowly-being-human",
+      "url": "https://pete.news/hellocomputer/slowly-being-human/",
+      "published_at": "2020-05-29T18:13:41.000+01:00",
+      "word_count": 678,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "mental health"
+      ],
+      "link_count": 12,
+      "image_count": 9,
+      "flesch_reading_ease": 69.3
+    },
+    {
+      "id": "66019ec62787e90001ad3e8c",
+      "title": "Black Lives Matter",
+      "slug": "black-lives-matter",
+      "url": "https://pete.news/hellocomputer/black-lives-matter/",
+      "published_at": "2020-06-05T19:24:03.000+01:00",
+      "word_count": 691,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Autism"
+      ],
+      "link_count": 14,
+      "image_count": 8,
+      "flesch_reading_ease": 68.4
+    },
+    {
+      "id": "66019ec62787e90001ad3e8d",
+      "title": "Black Autistic Lives Matter",
+      "slug": "black-autistic-lives-matter",
+      "url": "https://pete.news/hellocomputer/black-autistic-lives-matter/",
+      "published_at": "2020-06-12T22:57:18.000+01:00",
+      "word_count": 997,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "Autism",
+        "mental health",
+        "tips"
+      ],
+      "link_count": 34,
+      "image_count": 10,
+      "flesch_reading_ease": 69.3
+    },
+    {
+      "id": "66019ec62787e90001ad3e8e",
+      "title": "Pride",
+      "slug": "pride",
+      "url": "https://pete.news/hellocomputer/pride/",
+      "published_at": "2020-06-19T17:39:13.000+01:00",
+      "word_count": 981,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "pride"
+      ],
+      "link_count": 27,
+      "image_count": 12,
+      "flesch_reading_ease": 66.3
+    },
+    {
+      "id": "66019ec62787e90001ad3e8f",
+      "title": "Make it rain. kthxbye",
+      "slug": "make-it-rain-kthxbye",
+      "url": "https://pete.news/hellocomputer/make-it-rain-kthxbye/",
+      "published_at": "2020-06-26T21:48:25.000+01:00",
+      "word_count": 1191,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "mental health"
+      ],
+      "link_count": 21,
+      "image_count": 10,
+      "flesch_reading_ease": 69.4
+    },
+    {
+      "id": "66019ec62787e90001ad3e90",
+      "title": "Coasting along the coast",
+      "slug": "coasting-along-the-coast",
+      "url": "https://pete.news/hellocomputer/coasting-along-the-coast/",
+      "published_at": "2020-07-03T21:45:26.000+01:00",
+      "word_count": 1430,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "accessibility",
+        "Autism"
+      ],
+      "link_count": 26,
+      "image_count": 11,
+      "flesch_reading_ease": 72.1
+    },
+    {
+      "id": "66019ec62787e90001ad3e91",
+      "title": "Battling executive function disorder",
+      "slug": "battling-executive-function-disorder",
+      "url": "https://pete.news/hellocomputer/battling-executive-function-disorder/",
+      "published_at": "2020-07-10T21:32:51.000+01:00",
+      "word_count": 1203,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "executive function disorder",
+        "tips"
+      ],
+      "link_count": 40,
+      "image_count": 9,
+      "flesch_reading_ease": 68.5
+    },
+    {
+      "id": "66019ec62787e90001ad3e92",
+      "title": "It's my 2 year Autism diagnosis anniversary",
+      "slug": "its-my-2-year-autism-diagnosis-anniversary",
+      "url": "https://pete.news/hellocomputer/its-my-2-year-autism-diagnosis-anniversary/",
+      "published_at": "2020-07-17T16:04:01.000+01:00",
+      "word_count": 1303,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "yearly review"
+      ],
+      "link_count": 26,
+      "image_count": 12,
+      "flesch_reading_ease": 74.1
+    },
+    {
+      "id": "66019ec62787e90001ad3e93",
+      "title": "Battling executive function disorder - Part 2",
+      "slug": "battling-executive-function-disorder-d70",
+      "url": "https://pete.news/hellocomputer/battling-executive-function-disorder-d70/",
+      "published_at": "2020-07-24T18:08:46.000+01:00",
+      "word_count": 1105,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "executive function disorder",
+        "tips"
+      ],
+      "link_count": 32,
+      "image_count": 11,
+      "flesch_reading_ease": 73.5
+    },
+    {
+      "id": "66019ec62787e90001ad3e94",
+      "title": "New Year in The Hague",
+      "slug": "new-year-in-the-hague",
+      "url": "https://pete.news/hellocomputer/new-year-in-the-hague/",
+      "published_at": "2020-07-31T14:00:52.000+01:00",
+      "word_count": 1390,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "social media"
+      ],
+      "link_count": 18,
+      "image_count": 11,
+      "flesch_reading_ease": 73.7
+    },
+    {
+      "id": "66019ec62787e90001ad3e95",
+      "title": "There is no spoon",
+      "slug": "there-is-no-spoon",
+      "url": "https://pete.news/hellocomputer/there-is-no-spoon/",
+      "published_at": "2020-08-07T14:00:37.000+01:00",
+      "word_count": 1778,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "matrix",
+        "mental health"
+      ],
+      "link_count": 18,
+      "image_count": 10,
+      "flesch_reading_ease": 71.7
+    },
+    {
+      "id": "66019ec62787e90001ad3e96",
+      "title": "The stormy road of doing the right thing",
+      "slug": "the-stormy-road-of-doing-the-right",
+      "url": "https://pete.news/hellocomputer/the-stormy-road-of-doing-the-right/",
+      "published_at": "2020-08-14T15:20:50.000+01:00",
+      "word_count": 1862,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "analysis paralysis",
+        "Autism",
+        "depression",
+        "shutdown"
+      ],
+      "link_count": 19,
+      "image_count": 10,
+      "flesch_reading_ease": 74.4
+    },
+    {
+      "id": "66019ec62787e90001ad3e97",
+      "title": "Can video games help with anxiety?",
+      "slug": "can-video-games-help-with-anxiety",
+      "url": "https://pete.news/hellocomputer/can-video-games-help-with-anxiety/",
+      "published_at": "2020-08-21T15:17:37.000+01:00",
+      "word_count": 1176,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "video gaming"
+      ],
+      "link_count": 18,
+      "image_count": 6,
+      "flesch_reading_ease": 69.6
+    },
+    {
+      "id": "66019ec62787e90001ad3e98",
+      "title": "A story of RAGE and mindfulness",
+      "slug": "a-story-of-rage-and-mindfulness",
+      "url": "https://pete.news/hellocomputer/a-story-of-rage-and-mindfulness/",
+      "published_at": "2020-08-28T15:41:41.000+01:00",
+      "word_count": 1038,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "mental health",
+        "triggers"
+      ],
+      "link_count": 16,
+      "image_count": 10,
+      "flesch_reading_ease": 82.5
+    },
+    {
+      "id": "66019ec62787e90001ad3e99",
+      "title": "A trip up the Great Orme taught me something",
+      "slug": "a-trip-up-the-great-orme-taught-me",
+      "url": "https://pete.news/hellocomputer/a-trip-up-the-great-orme-taught-me/",
+      "published_at": "2020-09-04T20:11:59.000+01:00",
+      "word_count": 1453,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "exercise",
+        "mental health",
+        "nature"
+      ],
+      "link_count": 17,
+      "image_count": 8,
+      "flesch_reading_ease": 79.2
+    },
+    {
+      "id": "66019ec62787e90001ad3e9a",
+      "title": "Acceptance except when unacceptable.",
+      "slug": "acceptance-except-when-unacceptable",
+      "url": "https://pete.news/hellocomputer/acceptance-except-when-unacceptable/",
+      "published_at": "2020-09-11T14:30:42.000+01:00",
+      "word_count": 1020,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "acceptance"
+      ],
+      "link_count": 13,
+      "image_count": 5,
+      "flesch_reading_ease": 67.1
+    },
+    {
+      "id": "66019ec62787e90001ad3e9b",
+      "title": "iOS 14 from a mental health / autistic perspective",
+      "slug": "ios-14-from-a-mental-health-autistic",
+      "url": "https://pete.news/hellocomputer/ios-14-from-a-mental-health-autistic/",
+      "published_at": "2020-09-18T20:43:36.000+01:00",
+      "word_count": 1890,
+      "reading_time_minutes": 9,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "ios",
+        "mental health",
+        "tips"
+      ],
+      "link_count": 46,
+      "image_count": 12,
+      "flesch_reading_ease": 71.2
+    },
+    {
+      "id": "66019ec62787e90001ad3e9c",
+      "title": "This human is shutting down. Stand by...",
+      "slug": "this-human-is-shutting-down-stand",
+      "url": "https://pete.news/hellocomputer/this-human-is-shutting-down-stand/",
+      "published_at": "2020-09-25T14:57:14.000+01:00",
+      "word_count": 1119,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "shutdown"
+      ],
+      "link_count": 11,
+      "image_count": 7,
+      "flesch_reading_ease": 76.0
+    },
+    {
+      "id": "66019ec62787e90001ad3e9d",
+      "title": "Sayonara Wild Hearts and autistic masking",
+      "slug": "sayonara-wild-hearts-and-autistic",
+      "url": "https://pete.news/hellocomputer/sayonara-wild-hearts-and-autistic/",
+      "published_at": "2020-10-02T17:01:24.000+01:00",
+      "word_count": 1343,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "Autism"
+      ],
+      "link_count": 19,
+      "image_count": 12,
+      "flesch_reading_ease": 71.1
+    },
+    {
+      "id": "66019ec62787e90001ad3e9e",
+      "title": "I am exhausted. (Not a Carr/car joke)",
+      "slug": "i-am-exhausted-not-a-carrcar-joke",
+      "url": "https://pete.news/hellocomputer/i-am-exhausted-not-a-carrcar-joke/",
+      "published_at": "2020-10-09T20:46:15.000+01:00",
+      "word_count": 986,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "depression"
+      ],
+      "link_count": 15,
+      "image_count": 6,
+      "flesch_reading_ease": 75.6
+    },
+    {
+      "id": "66019ec62787e90001ad3e9f",
+      "title": "Do I have the energy to be autistic for life?",
+      "slug": "do-i-have-the-energy-to-be-autistic",
+      "url": "https://pete.news/hellocomputer/do-i-have-the-energy-to-be-autistic/",
+      "published_at": "2020-10-16T15:42:52.000+01:00",
+      "word_count": 1261,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Autism"
+      ],
+      "link_count": 20,
+      "image_count": 7,
+      "flesch_reading_ease": 72.0
+    },
+    {
+      "id": "66019ec62787e90001ad3ea0",
+      "title": "The chatty adventures of Mr Robot aka language and autism",
+      "slug": "the-chatty-adventures-of-mr-robot",
+      "url": "https://pete.news/hellocomputer/the-chatty-adventures-of-mr-robot/",
+      "published_at": "2020-10-23T14:55:33.000+01:00",
+      "word_count": 1299,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Autism"
+      ],
+      "link_count": 20,
+      "image_count": 8,
+      "flesch_reading_ease": 65.1
+    },
+    {
+      "id": "66019ec62787e90001ad3ea1",
+      "title": "I just want you to be happy",
+      "slug": "i-just-want-you-to-be-happy",
+      "url": "https://pete.news/hellocomputer/i-just-want-you-to-be-happy/",
+      "published_at": "2020-10-30T17:42:32.000+00:00",
+      "word_count": 1264,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "depression"
+      ],
+      "link_count": 26,
+      "image_count": 6,
+      "flesch_reading_ease": 75.3
+    },
+    {
+      "id": "66019ec62787e90001ad3ea2",
+      "title": "Journaling as a way to record and let go",
+      "slug": "journaling-as-a-way-to-record-and",
+      "url": "https://pete.news/hellocomputer/journaling-as-a-way-to-record-and/",
+      "published_at": "2020-11-06T18:45:02.000+00:00",
+      "word_count": 1026,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "journaling",
+        "mental health",
+        "tips"
+      ],
+      "link_count": 37,
+      "image_count": 9,
+      "flesch_reading_ease": 69.9
+    },
+    {
+      "id": "66019ec62787e90001ad3ea3",
+      "title": "How I'm trying to avoid being eaten by zombies in the apocalypse.",
+      "slug": "how-im-trying-to-avoid-being-eaten",
+      "url": "https://pete.news/hellocomputer/how-im-trying-to-avoid-being-eaten/",
+      "published_at": "2020-11-13T17:29:05.000+00:00",
+      "word_count": 1259,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "comparitive thinking",
+        "depression"
+      ],
+      "link_count": 19,
+      "image_count": 9,
+      "flesch_reading_ease": 72.1
+    },
+    {
+      "id": "66019ec62787e90001ad3ea4",
+      "title": "Video Games and anxiety revisited",
+      "slug": "video-games-and-anxiety-revisited",
+      "url": "https://pete.news/hellocomputer/video-games-and-anxiety-revisited/",
+      "published_at": "2020-11-20T18:47:07.000+00:00",
+      "word_count": 1271,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "mental health",
+        "video gaming"
+      ],
+      "link_count": 32,
+      "image_count": 6,
+      "flesch_reading_ease": 67.8
+    },
+    {
+      "id": "66019ec62787e90001ad3ea5",
+      "title": "Christmas. It's complex.",
+      "slug": "christmas-its-complex",
+      "url": "https://pete.news/hellocomputer/christmas-its-complex/",
+      "published_at": "2020-11-28T00:46:11.000+00:00",
+      "word_count": 1263,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "Autism",
+        "christmas",
+        "sensory issues"
+      ],
+      "link_count": 15,
+      "image_count": 10,
+      "flesch_reading_ease": 72.9
+    },
+    {
+      "id": "66019ec62787e90001ad3ea6",
+      "title": "Avoiding triggers with Twitter mute filters",
+      "slug": "avoiding-triggers-with-twitter-mute",
+      "url": "https://pete.news/hellocomputer/avoiding-triggers-with-twitter-mute/",
+      "published_at": "2020-12-04T14:00:57.000+00:00",
+      "word_count": 1386,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "technology",
+        "tips",
+        "triggers"
+      ],
+      "link_count": 28,
+      "image_count": 6,
+      "flesch_reading_ease": 67.6
+    },
+    {
+      "id": "66019ec62787e90001ad3ea7",
+      "title": "Ho. Ho. Ho.",
+      "slug": "ho-ho-ho",
+      "url": "https://pete.news/hellocomputer/ho-ho-ho/",
+      "published_at": "2020-12-11T14:07:09.000+00:00",
+      "word_count": 1996,
+      "reading_time_minutes": 9,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "christmas",
+        "depression"
+      ],
+      "link_count": 13,
+      "image_count": 7,
+      "flesch_reading_ease": 76.0
+    },
+    {
+      "id": "66019ec62787e90001ad3ea8",
+      "title": "Christmasticle - It's a Christmas Listicle",
+      "slug": "christmasticle-its-a-christmas-listicle",
+      "url": "https://pete.news/hellocomputer/christmasticle-its-a-christmas-listicle/",
+      "published_at": "2020-12-18T17:17:57.000+00:00",
+      "word_count": 1537,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "christmas"
+      ],
+      "link_count": 21,
+      "image_count": 8,
+      "flesch_reading_ease": 76.1
+    },
+    {
+      "id": "66019ec62787e90001ad3ea9",
+      "title": "Seasons Greetings",
+      "slug": "seasons-greetings",
+      "url": "https://pete.news/hellocomputer/seasons-greetings/",
+      "published_at": "2020-12-24T14:00:22.000+00:00",
+      "word_count": 235,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "christmas"
+      ],
+      "link_count": 17,
+      "image_count": 4,
+      "flesch_reading_ease": 72.1
+    },
+    {
+      "id": "66019ec62787e90001ad3eaa",
+      "title": "New Year, who dis?",
+      "slug": "new-year-who-dis",
+      "url": "https://pete.news/hellocomputer/new-year-who-dis/",
+      "published_at": "2021-01-01T14:00:49.000+00:00",
+      "word_count": 257,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer"
+      ],
+      "link_count": 18,
+      "image_count": 4,
+      "flesch_reading_ease": 68.8
+    },
+    {
+      "id": "66019ec62787e90001ad3eab",
+      "title": "20 positive things from 2020",
+      "slug": "20-positive-things-from-2020",
+      "url": "https://pete.news/hellocomputer/20-positive-things-from-2020/",
+      "published_at": "2021-01-08T17:11:16.000+00:00",
+      "word_count": 1237,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Review"
+      ],
+      "link_count": 13,
+      "image_count": 8,
+      "flesch_reading_ease": 78.6
+    },
+    {
+      "id": "66019ec62787e90001ad3eac",
+      "title": "What a year of open water swimming did for my mental health",
+      "slug": "what-a-year-of-open-water-swimming",
+      "url": "https://pete.news/hellocomputer/what-a-year-of-open-water-swimming/",
+      "published_at": "2021-01-15T14:16:08.000+00:00",
+      "word_count": 1624,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "mental health",
+        "swimming"
+      ],
+      "link_count": 20,
+      "image_count": 10,
+      "flesch_reading_ease": 76.7
+    },
+    {
+      "id": "66019ec62787e90001ad3ead",
+      "title": "Don't go to war over a disagreement",
+      "slug": "dont-go-to-war-over-a-disagreement",
+      "url": "https://pete.news/hellocomputer/dont-go-to-war-over-a-disagreement/",
+      "published_at": "2021-01-22T14:18:45.000+00:00",
+      "word_count": 921,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "disagreements"
+      ],
+      "link_count": 13,
+      "image_count": 7,
+      "flesch_reading_ease": 71.7
+    },
+    {
+      "id": "66019ec62787e90001ad3eae",
+      "title": "You Be You",
+      "slug": "you-be-you",
+      "url": "https://pete.news/hellocomputer/you-be-you/",
+      "published_at": "2021-01-29T16:23:47.000+00:00",
+      "word_count": 1331,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "comparitive thinking",
+        "depression"
+      ],
+      "link_count": 19,
+      "image_count": 9,
+      "flesch_reading_ease": 68.6
+    },
+    {
+      "id": "66019ec62787e90001ad3eaf",
+      "title": "*whumpf* man down",
+      "slug": "whumpf-man-down",
+      "url": "https://pete.news/hellocomputer/whumpf-man-down/",
+      "published_at": "2021-02-05T17:47:20.000+00:00",
+      "word_count": 625,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer"
+      ],
+      "link_count": 10,
+      "image_count": 5,
+      "flesch_reading_ease": 80.7
+    },
+    {
+      "id": "66019ec62787e90001ad3eb0",
+      "title": "Noise disables me. Technology enables me.",
+      "slug": "noise-disables-me-technology-enables",
+      "url": "https://pete.news/hellocomputer/noise-disables-me-technology-enables/",
+      "published_at": "2021-02-12T17:56:50.000+00:00",
+      "word_count": 1551,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "sensory issues",
+        "technology"
+      ],
+      "link_count": 15,
+      "image_count": 8,
+      "flesch_reading_ease": 70.7
+    },
+    {
+      "id": "66019ec62787e90001ad3eb1",
+      "title": "Shame! Shame! Shame! I need to let it all go and free my mind.",
+      "slug": "shame-shame-shame-i-need-to-let-it",
+      "url": "https://pete.news/hellocomputer/shame-shame-shame-i-need-to-let-it/",
+      "published_at": "2021-02-19T14:00:12.000+00:00",
+      "word_count": 2332,
+      "reading_time_minutes": 10,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "shame"
+      ],
+      "link_count": 15,
+      "image_count": 9,
+      "flesch_reading_ease": 71.9
+    },
+    {
+      "id": "66019ec62787e90001ad3eb2",
+      "title": "Why don't I miss anything?",
+      "slug": "why-dont-i-miss-anything",
+      "url": "https://pete.news/hellocomputer/why-dont-i-miss-anything/",
+      "published_at": "2021-02-26T22:52:24.000+00:00",
+      "word_count": 1076,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "pandemic"
+      ],
+      "link_count": 14,
+      "image_count": 7,
+      "flesch_reading_ease": 76.4
+    },
+    {
+      "id": "66019ec62787e90001ad3eb3",
+      "title": "Weird Pride Day",
+      "slug": "weird-pride-day",
+      "url": "https://pete.news/hellocomputer/weird-pride-day/",
+      "published_at": "2021-03-05T14:00:29.000+00:00",
+      "word_count": 984,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "celebration",
+        "neurodiversity",
+        "pride"
+      ],
+      "link_count": 15,
+      "image_count": 8,
+      "flesch_reading_ease": 77.2
+    },
+    {
+      "id": "66019ec62787e90001ad3eb4",
+      "title": "Some days change breaks me",
+      "slug": "some-days-change-breaks-me",
+      "url": "https://pete.news/hellocomputer/some-days-change-breaks-me/",
+      "published_at": "2021-03-12T14:00:28.000+00:00",
+      "word_count": 627,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "change"
+      ],
+      "link_count": 13,
+      "image_count": 8,
+      "flesch_reading_ease": 77.0
+    },
+    {
+      "id": "66019ec62787e90001ad3eb5",
+      "title": "Neurodiversity Celebration Week",
+      "slug": "neurodiversity-celebration-week",
+      "url": "https://pete.news/hellocomputer/neurodiversity-celebration-week/",
+      "published_at": "2021-03-19T14:00:49.000+00:00",
+      "word_count": 1064,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "acceptance",
+        "Autism",
+        "neurodiversity"
+      ],
+      "link_count": 17,
+      "image_count": 8,
+      "flesch_reading_ease": 59.8
+    },
+    {
+      "id": "66019ec62787e90001ad3eb6",
+      "title": "The year of... what was that?",
+      "slug": "the-year-of-what-was-that",
+      "url": "https://pete.news/hellocomputer/the-year-of-what-was-that/",
+      "published_at": "2021-03-26T14:00:56.000+00:00",
+      "word_count": 1132,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "pandemic"
+      ],
+      "link_count": 17,
+      "image_count": 7,
+      "flesch_reading_ease": 77.5
+    },
+    {
+      "id": "66019ec62787e90001ad3eb7",
+      "title": "Autism Acceptance",
+      "slug": "autism-acceptance",
+      "url": "https://pete.news/hellocomputer/autism-acceptance/",
+      "published_at": "2021-04-02T09:55:40.000+01:00",
+      "word_count": 984,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "acceptance",
+        "Autism"
+      ],
+      "link_count": 15,
+      "image_count": 7,
+      "flesch_reading_ease": 69.1
+    },
+    {
+      "id": "66019ec62787e90001ad3eb8",
+      "title": "My digital self",
+      "slug": "my-digital-self",
+      "url": "https://pete.news/hellocomputer/my-digital-self/",
+      "published_at": "2021-04-09T17:36:29.000+01:00",
+      "word_count": 901,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "identity",
+        "representation"
+      ],
+      "link_count": 15,
+      "image_count": 6,
+      "flesch_reading_ease": 71.4
+    },
+    {
+      "id": "66019ec62787e90001ad3eb9",
+      "title": "Quieting the mind",
+      "slug": "quieting-the-mind",
+      "url": "https://pete.news/hellocomputer/quieting-the-mind/",
+      "published_at": "2021-04-16T14:02:22.000+01:00",
+      "word_count": 800,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "anxiety"
+      ],
+      "link_count": 11,
+      "image_count": 5,
+      "flesch_reading_ease": 76.7
+    },
+    {
+      "id": "66019ec62787e90001ad3eba",
+      "title": "The return of social anxiety",
+      "slug": "the-return-of-social-anxiety",
+      "url": "https://pete.news/hellocomputer/the-return-of-social-anxiety/",
+      "published_at": "2021-04-23T14:30:46.000+01:00",
+      "word_count": 1228,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "social anxiety"
+      ],
+      "link_count": 12,
+      "image_count": 7,
+      "flesch_reading_ease": 77.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ebb",
+      "title": "Inspiration, anxiety and Instagram",
+      "slug": "inspiration-anxiety-and-instagram",
+      "url": "https://pete.news/hellocomputer/inspiration-anxiety-and-instagram/",
+      "published_at": "2021-04-30T16:20:34.000+01:00",
+      "word_count": 716,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "comparitive thinking"
+      ],
+      "link_count": 14,
+      "image_count": 6,
+      "flesch_reading_ease": 71.7
+    },
+    {
+      "id": "66019ec62787e90001ad3ebc",
+      "title": "Awareness of my mental health",
+      "slug": "awareness-of-my-mental-health",
+      "url": "https://pete.news/hellocomputer/awareness-of-my-mental-health/",
+      "published_at": "2021-05-07T15:36:31.000+01:00",
+      "word_count": 248,
+      "reading_time_minutes": 1,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "depression"
+      ],
+      "link_count": 7,
+      "image_count": 1,
+      "flesch_reading_ease": 79.0
+    },
+    {
+      "id": "66019ec62787e90001ad3ebd",
+      "title": "Mental Health Awareness Week",
+      "slug": "mental-health-awareness-week",
+      "url": "https://pete.news/hellocomputer/mental-health-awareness-week/",
+      "published_at": "2021-05-15T12:53:04.000+01:00",
+      "word_count": 1670,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "mental health",
+        "nature"
+      ],
+      "link_count": 20,
+      "image_count": 7,
+      "flesch_reading_ease": 79.8
+    },
+    {
+      "id": "66019ec62787e90001ad3ebe",
+      "title": "Anxiety train! All aboard",
+      "slug": "anxiety-train-all-aboard",
+      "url": "https://pete.news/hellocomputer/anxiety-train-all-aboard/",
+      "published_at": "2021-05-22T14:41:40.000+01:00",
+      "word_count": 1291,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "anxiety"
+      ],
+      "link_count": 10,
+      "image_count": 6,
+      "flesch_reading_ease": 81.1
+    },
+    {
+      "id": "66019ec62787e90001ad3ebf",
+      "title": "Anxiety train Part 2",
+      "slug": "anxiety-train-part-2",
+      "url": "https://pete.news/hellocomputer/anxiety-train-part-2/",
+      "published_at": "2021-06-04T14:00:16.000+01:00",
+      "word_count": 1063,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "forest for the trees"
+      ],
+      "link_count": 9,
+      "image_count": 6,
+      "flesch_reading_ease": 75.3
+    },
+    {
+      "id": "66019ec62787e90001ad3ec0",
+      "title": "iOS 15 from an autistic perspective",
+      "slug": "ios-15-from-an-autistic-perspective",
+      "url": "https://pete.news/hellocomputer/ios-15-from-an-autistic-perspective/",
+      "published_at": "2021-06-11T17:21:17.000+01:00",
+      "word_count": 1972,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "ios",
+        "technology"
+      ],
+      "link_count": 23,
+      "image_count": 6,
+      "flesch_reading_ease": 64.0
+    },
+    {
+      "id": "66019ec62787e90001ad3ec1",
+      "title": "Trying to be a better photographer",
+      "slug": "trying-to-be-a-better-photographer",
+      "url": "https://pete.news/hellocomputer/trying-to-be-a-better-photographer/",
+      "published_at": "2021-06-18T14:00:07.000+01:00",
+      "word_count": 1152,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "decision making"
+      ],
+      "link_count": 11,
+      "image_count": 7,
+      "flesch_reading_ease": 77.9
+    },
+    {
+      "id": "66019ec62787e90001ad3ec2",
+      "title": "Autistic Pride",
+      "slug": "autistic-pride",
+      "url": "https://pete.news/hellocomputer/autistic-pride/",
+      "published_at": "2021-06-25T16:50:42.000+01:00",
+      "word_count": 987,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Autism"
+      ],
+      "link_count": 11,
+      "image_count": 6,
+      "flesch_reading_ease": 72.7
+    },
+    {
+      "id": "66019ec62787e90001ad3ec3",
+      "title": "Autistic Shutdown",
+      "slug": "autistic-shutdown",
+      "url": "https://pete.news/hellocomputer/autistic-shutdown/",
+      "published_at": "2021-07-02T14:23:23.000+01:00",
+      "word_count": 1707,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "shutdown"
+      ],
+      "link_count": 15,
+      "image_count": 5,
+      "flesch_reading_ease": 74.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ec4",
+      "title": "A quiet week",
+      "slug": "a-quiet-week",
+      "url": "https://pete.news/hellocomputer/a-quiet-week/",
+      "published_at": "2021-07-09T17:46:30.000+01:00",
+      "word_count": 206,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer"
+      ],
+      "link_count": 12,
+      "image_count": 7,
+      "flesch_reading_ease": 50.9
+    },
+    {
+      "id": "66019ec62787e90001ad3ec5",
+      "title": "3rd anniversary of my autism diagnosis",
+      "slug": "3rd-anniversary-of-my-autism-diagnosis",
+      "url": "https://pete.news/hellocomputer/3rd-anniversary-of-my-autism-diagnosis/",
+      "published_at": "2021-07-17T12:34:21.000+01:00",
+      "word_count": 1859,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "Autism",
+        "yearly review"
+      ],
+      "link_count": 19,
+      "image_count": 8,
+      "flesch_reading_ease": 72.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ec6",
+      "title": "Blaming my autistic ADHD self for something I can't control",
+      "slug": "blaming-my-autistic-adhd-self-for",
+      "url": "https://pete.news/hellocomputer/blaming-my-autistic-adhd-self-for/",
+      "published_at": "2021-07-25T17:50:43.000+01:00",
+      "word_count": 962,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "Autism",
+        "control",
+        "letting go"
+      ],
+      "link_count": 12,
+      "image_count": 6,
+      "flesch_reading_ease": 76.1
+    },
+    {
+      "id": "66019ec62787e90001ad3ec7",
+      "title": "I didn't turn autistic. Please accept that. Accept me.",
+      "slug": "i-didnt-turn-autistic-please-accept",
+      "url": "https://pete.news/hellocomputer/i-didnt-turn-autistic-please-accept/",
+      "published_at": "2021-08-06T14:00:03.000+01:00",
+      "word_count": 842,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "representation"
+      ],
+      "link_count": 9,
+      "image_count": 5,
+      "flesch_reading_ease": 72.6
+    },
+    {
+      "id": "66019ec62787e90001ad3ec8",
+      "title": "I now have the words to describe who I am.",
+      "slug": "i-now-have-the-words-to-describe",
+      "url": "https://pete.news/hellocomputer/i-now-have-the-words-to-describe/",
+      "published_at": "2021-08-13T14:00:49.000+01:00",
+      "word_count": 425,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "gender",
+        "identity",
+        "LGBTQ+",
+        "non-binary"
+      ],
+      "link_count": 10,
+      "image_count": 5,
+      "flesch_reading_ease": 70.9
+    },
+    {
+      "id": "66019ec62787e90001ad3ec9",
+      "title": "he/they is non-binary now",
+      "slug": "hethey-is-non-binary-now",
+      "url": "https://pete.news/hellocomputer/hethey-is-non-binary-now/",
+      "published_at": "2021-08-20T18:21:46.000+01:00",
+      "word_count": 3685,
+      "reading_time_minutes": 15,
+      "tags": [
+        "HelloComputer",
+        "gender",
+        "identity",
+        "non-binary"
+      ],
+      "link_count": 31,
+      "image_count": 6,
+      "flesch_reading_ease": 75.7
+    },
+    {
+      "id": "66019ec62787e90001ad3eca",
+      "title": "Being non-binary - followup FAQ",
+      "slug": "being-non-binary-followup-faq",
+      "url": "https://pete.news/hellocomputer/being-non-binary-followup-faq/",
+      "published_at": "2021-08-27T14:00:39.000+01:00",
+      "word_count": 1257,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "FAQ",
+        "gender",
+        "identity",
+        "non-binary"
+      ],
+      "link_count": 25,
+      "image_count": 6,
+      "flesch_reading_ease": 72.7
+    },
+    {
+      "id": "66019ec62787e90001ad3ecb",
+      "title": "Did the pandemic help be understand my identity?",
+      "slug": "did-the-pandemic-help-be-understand",
+      "url": "https://pete.news/hellocomputer/did-the-pandemic-help-be-understand/",
+      "published_at": "2021-09-03T15:33:17.000+01:00",
+      "word_count": 1099,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "identity",
+        "non-binary",
+        "pandemic"
+      ],
+      "link_count": 16,
+      "image_count": 6,
+      "flesch_reading_ease": 68.2
+    },
+    {
+      "id": "66019ec62787e90001ad3ecc",
+      "title": "Fear, doubt, disbelief. Got to let it all go.",
+      "slug": "fear-doubt-disbelief-got-to-let-it",
+      "url": "https://pete.news/hellocomputer/fear-doubt-disbelief-got-to-let-it/",
+      "published_at": "2021-09-10T14:00:13.000+01:00",
+      "word_count": 1284,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "fear",
+        "skinny dipping",
+        "swimming"
+      ],
+      "link_count": 12,
+      "image_count": 6,
+      "flesch_reading_ease": 74.0
+    },
+    {
+      "id": "66019ec62787e90001ad3ecd",
+      "title": "The problem is choice",
+      "slug": "the-problem-is-choice",
+      "url": "https://pete.news/hellocomputer/the-problem-is-choice/",
+      "published_at": "2021-09-18T20:50:05.000+01:00",
+      "word_count": 1682,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "analysis paralysis",
+        "Autism",
+        "decision making"
+      ],
+      "link_count": 11,
+      "image_count": 6,
+      "flesch_reading_ease": 79.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ece",
+      "title": "Why I find debates hard to let go off, minutes, hours, days, weeks later.",
+      "slug": "why-i-find-debates-hard-to-let-go",
+      "url": "https://pete.news/hellocomputer/why-i-find-debates-hard-to-let-go/",
+      "published_at": "2021-09-24T14:00:08.000+01:00",
+      "word_count": 1399,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Autism"
+      ],
+      "link_count": 13,
+      "image_count": 6,
+      "flesch_reading_ease": 67.4
+    },
+    {
+      "id": "66019ec62787e90001ad3ecf",
+      "title": "Birthday depression blerg",
+      "slug": "birthday-depression-blerg",
+      "url": "https://pete.news/hellocomputer/birthday-depression-blerg/",
+      "published_at": "2021-10-01T16:01:30.000+01:00",
+      "word_count": 1047,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "birthday",
+        "depression"
+      ],
+      "link_count": 13,
+      "image_count": 6,
+      "flesch_reading_ease": 81.8
+    },
+    {
+      "id": "66019ec62787e90001ad3ed0",
+      "title": "Is anxiety all in my head?",
+      "slug": "is-anxiety-all-in-my-head",
+      "url": "https://pete.news/hellocomputer/is-anxiety-all-in-my-head/",
+      "published_at": "2021-10-08T14:00:13.000+01:00",
+      "word_count": 853,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "anxiety"
+      ],
+      "link_count": 11,
+      "image_count": 5,
+      "flesch_reading_ease": 66.2
+    },
+    {
+      "id": "66019ec62787e90001ad3ed1",
+      "title": "Is anxiety all in my head or am I being ableist?",
+      "slug": "is-anxiety-all-in-my-head-or-am-i",
+      "url": "https://pete.news/hellocomputer/is-anxiety-all-in-my-head-or-am-i/",
+      "published_at": "2021-10-15T15:32:15.000+01:00",
+      "word_count": 791,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "abelism",
+        "anxiety",
+        "Autism"
+      ],
+      "link_count": 13,
+      "image_count": 4,
+      "flesch_reading_ease": 58.9
+    },
+    {
+      "id": "66019ec62787e90001ad3ed2",
+      "title": "Am I courageous?",
+      "slug": "am-i-courageous",
+      "url": "https://pete.news/hellocomputer/am-i-courageous/",
+      "published_at": "2021-10-22T17:48:57.000+01:00",
+      "word_count": 1090,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "confidence",
+        "courage"
+      ],
+      "link_count": 18,
+      "image_count": 4,
+      "flesch_reading_ease": 66.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ed3",
+      "title": "Be bold. Be brave. Be courageous.",
+      "slug": "be-bold-be-brave-be-courageous",
+      "url": "https://pete.news/hellocomputer/be-bold-be-brave-be-courageous/",
+      "published_at": "2021-10-29T21:46:17.000+01:00",
+      "word_count": 2253,
+      "reading_time_minutes": 10,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "confidence",
+        "growth",
+        "health",
+        "skinny dipping",
+        "swimming"
+      ],
+      "link_count": 16,
+      "image_count": 9,
+      "flesch_reading_ease": 75.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ed6",
+      "title": "Issue 101",
+      "slug": "issue101",
+      "url": "https://pete.news/hellocomputer/issue101/",
+      "published_at": "2021-11-06T21:41:53.000+00:00",
+      "word_count": 442,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "site"
+      ],
+      "link_count": 10,
+      "image_count": 1,
+      "flesch_reading_ease": 73.7
+    },
+    {
+      "id": "66019ec62787e90001ad3ed7",
+      "title": "Permission to feel silly",
+      "slug": "permission-to-feel-silly",
+      "url": "https://pete.news/hellocomputer/permission-to-feel-silly/",
+      "published_at": "2021-11-12T19:49:21.000+00:00",
+      "word_count": 644,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "dance",
+        "letting go",
+        "mental health"
+      ],
+      "link_count": 10,
+      "image_count": 5,
+      "flesch_reading_ease": 78.8
+    },
+    {
+      "id": "66019ec62787e90001ad3ed8",
+      "title": "Autistic Burnout",
+      "slug": "autistic-burnout",
+      "url": "https://pete.news/hellocomputer/autistic-burnout/",
+      "published_at": "2021-11-19T17:30:06.000+00:00",
+      "word_count": 1606,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "burnout"
+      ],
+      "link_count": 17,
+      "image_count": 7,
+      "flesch_reading_ease": 76.4
+    },
+    {
+      "id": "66019ec62787e90001ad3ed9",
+      "title": "Could I have a new brain please?",
+      "slug": "could-i-have-a-new-brain-please",
+      "url": "https://pete.news/hellocomputer/could-i-have-a-new-brain-please/",
+      "published_at": "2021-11-26T20:52:46.000+00:00",
+      "word_count": 516,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "Autism"
+      ],
+      "link_count": 11,
+      "image_count": 3,
+      "flesch_reading_ease": 74.7
+    },
+    {
+      "id": "66019ec62787e90001ad3eda",
+      "title": "The most wonderful time of the year",
+      "slug": "the-most-wonderful-time-of-the-year",
+      "url": "https://pete.news/hellocomputer/the-most-wonderful-time-of-the-year/",
+      "published_at": "2021-12-04T17:11:26.000+00:00",
+      "word_count": 811,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "Autism",
+        "christmas",
+        "reframing"
+      ],
+      "link_count": 17,
+      "image_count": 5,
+      "flesch_reading_ease": 70.4
+    },
+    {
+      "id": "66019ec62787e90001ad3edb",
+      "title": "Changing my views on change",
+      "slug": "changing-my-views-on-change",
+      "url": "https://pete.news/hellocomputer/changing-my-views-on-change/",
+      "published_at": "2021-12-10T15:28:43.000+00:00",
+      "word_count": 1405,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "change"
+      ],
+      "link_count": 12,
+      "image_count": 6,
+      "flesch_reading_ease": 73.0
+    },
+    {
+      "id": "66019ec62787e90001ad3edd",
+      "title": "2021 end of year wrap up",
+      "slug": "2021-end-of-year-wrap-up",
+      "url": "https://pete.news/hellocomputer/2021-end-of-year-wrap-up/",
+      "published_at": "2021-12-18T14:13:47.000+00:00",
+      "word_count": 1263,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "2021",
+        "non-binary",
+        "yearly review"
+      ],
+      "link_count": 30,
+      "image_count": 4,
+      "flesch_reading_ease": 71.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ede",
+      "title": "Seasons Greetings",
+      "slug": "seasons-greetings-2021",
+      "url": "https://pete.news/hellocomputer/seasons-greetings-2021/",
+      "published_at": "2021-12-24T14:00:00.000+00:00",
+      "word_count": 110,
+      "reading_time_minutes": 1,
+      "tags": [
+        "HelloComputer",
+        "christmas"
+      ],
+      "link_count": 8,
+      "image_count": 0,
+      "flesch_reading_ease": 59.1
+    },
+    {
+      "id": "66019ec62787e90001ad3edf",
+      "title": "Dance",
+      "slug": "dance",
+      "url": "https://pete.news/hellocomputer/dance/",
+      "published_at": "2021-12-31T14:56:10.000+00:00",
+      "word_count": 224,
+      "reading_time_minutes": 1,
+      "tags": [
+        "HelloComputer",
+        "confidence",
+        "dance"
+      ],
+      "link_count": 6,
+      "image_count": 1,
+      "flesch_reading_ease": 75.7
+    },
+    {
+      "id": "66019ec62787e90001ad3ee0",
+      "title": "Hello 2022",
+      "slug": "hello-2022",
+      "url": "https://pete.news/hellocomputer/hello-2022/",
+      "published_at": "2022-01-07T17:30:26.000+00:00",
+      "word_count": 904,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "resolutions",
+        "yearly theme"
+      ],
+      "link_count": 14,
+      "image_count": 3,
+      "flesch_reading_ease": 76.8
+    },
+    {
+      "id": "66019ec62787e90001ad3ee1",
+      "title": "An attempt at art therapy",
+      "slug": "an-attempt-at-art-therapy",
+      "url": "https://pete.news/hellocomputer/an-attempt-at-art-therapy/",
+      "published_at": "2022-01-15T20:42:07.000+00:00",
+      "word_count": 722,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "art",
+        "art therapy",
+        "depression"
+      ],
+      "link_count": 8,
+      "image_count": 2,
+      "flesch_reading_ease": 71.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ee2",
+      "title": "Has anything helped my depression?",
+      "slug": "has-anything-helped-my-depression",
+      "url": "https://pete.news/hellocomputer/has-anything-helped-my-depression/",
+      "published_at": "2022-01-21T15:00:24.000+00:00",
+      "word_count": 1310,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "depression",
+        "photography",
+        "running",
+        "swimming"
+      ],
+      "link_count": 43,
+      "image_count": 4,
+      "flesch_reading_ease": 65.8
+    },
+    {
+      "id": "66019ec62787e90001ad3ee3",
+      "title": "Courage and connection",
+      "slug": "courage-and-connection",
+      "url": "https://pete.news/hellocomputer/courage-and-connection/",
+      "published_at": "2022-01-28T12:21:18.000+00:00",
+      "word_count": 1504,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "confidence",
+        "connection",
+        "courage",
+        "matrix",
+        "mental health",
+        "non-binary"
+      ],
+      "link_count": 14,
+      "image_count": 4,
+      "flesch_reading_ease": 72.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ee4",
+      "title": "Gaming and mental health revisited again",
+      "slug": "gaming-and-mental-health-revisited-again",
+      "url": "https://pete.news/hellocomputer/gaming-and-mental-health-revisited-again/",
+      "published_at": "2022-02-05T14:08:14.000+00:00",
+      "word_count": 969,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "mental health",
+        "video gaming"
+      ],
+      "link_count": 13,
+      "image_count": 3,
+      "flesch_reading_ease": 70.4
+    },
+    {
+      "id": "66019ec62787e90001ad3ee5",
+      "title": "Nope",
+      "slug": "nope",
+      "url": "https://pete.news/hellocomputer/nope/",
+      "published_at": "2022-02-12T13:09:53.000+00:00",
+      "word_count": 295,
+      "reading_time_minutes": 1,
+      "tags": [
+        "HelloComputer",
+        "depression"
+      ],
+      "link_count": 9,
+      "image_count": 0,
+      "flesch_reading_ease": 56.8
+    },
+    {
+      "id": "66019ec62787e90001ad3ee6",
+      "title": "What do I want?",
+      "slug": "what-do-i-want",
+      "url": "https://pete.news/hellocomputer/what-do-i-want/",
+      "published_at": "2022-02-25T22:36:57.000+00:00",
+      "word_count": 1112,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "depression",
+        "mental illness"
+      ],
+      "link_count": 14,
+      "image_count": 4,
+      "flesch_reading_ease": 77.0
+    },
+    {
+      "id": "66019ec62787e90001ad3ee7",
+      "title": "Are things actually saving me?",
+      "slug": "are-things-actually-saving-me",
+      "url": "https://pete.news/hellocomputer/are-things-actually-saving-me/",
+      "published_at": "2022-03-04T16:12:04.000+00:00",
+      "word_count": 889,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "depression",
+        "running"
+      ],
+      "link_count": 10,
+      "image_count": 4,
+      "flesch_reading_ease": 79.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ee8",
+      "title": "Thoughts on Headspace",
+      "slug": "thoughts-on-headspace",
+      "url": "https://pete.news/hellocomputer/thoughts-on-headspace/",
+      "published_at": "2022-03-11T14:00:00.000+00:00",
+      "word_count": 935,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "apps",
+        "depression"
+      ],
+      "link_count": 12,
+      "image_count": 5,
+      "flesch_reading_ease": 76.7
+    },
+    {
+      "id": "66019ec62787e90001ad3ee9",
+      "title": "Overload season approaches",
+      "slug": "overload-season-approaches",
+      "url": "https://pete.news/hellocomputer/overload-season-approaches/",
+      "published_at": "2022-03-25T19:05:48.000+00:00",
+      "word_count": 611,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "overload",
+        "seasons",
+        "sensory issues"
+      ],
+      "link_count": 9,
+      "image_count": 4,
+      "flesch_reading_ease": 73.8
+    },
+    {
+      "id": "66019ec62787e90001ad3eea",
+      "title": "Being visibly Non-binary",
+      "slug": "being-visibly-non-binary",
+      "url": "https://pete.news/hellocomputer/being-visibly-non-binary/",
+      "published_at": "2022-04-01T15:28:56.000+01:00",
+      "word_count": 1022,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "non-binary",
+        "tdov",
+        "trans"
+      ],
+      "link_count": 12,
+      "image_count": 4,
+      "flesch_reading_ease": 65.7
+    },
+    {
+      "id": "66019ec62787e90001ad3eeb",
+      "title": "It’s been an awful week for trans rights",
+      "slug": "its-been-an-awful-week-for-trans-rights",
+      "url": "https://pete.news/hellocomputer/its-been-an-awful-week-for-trans-rights/",
+      "published_at": "2022-04-08T16:53:39.000+01:00",
+      "word_count": 2457,
+      "reading_time_minutes": 10,
+      "tags": [
+        "HelloComputer",
+        "conversion therapy",
+        "ehrc",
+        "trans"
+      ],
+      "link_count": 41,
+      "image_count": 5,
+      "flesch_reading_ease": 63.1
+    },
+    {
+      "id": "66019ec62787e90001ad3eec",
+      "title": "Internalised ableism",
+      "slug": "internalised-ableism",
+      "url": "https://pete.news/hellocomputer/internalised-ableism/",
+      "published_at": "2022-04-15T15:27:58.000+01:00",
+      "word_count": 724,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "abelism",
+        "Autism"
+      ],
+      "link_count": 5,
+      "image_count": 4,
+      "flesch_reading_ease": 76.1
+    },
+    {
+      "id": "66019ec62787e90001ad3eed",
+      "title": "Confidence",
+      "slug": "confidence",
+      "url": "https://pete.news/hellocomputer/confidence/",
+      "published_at": "2022-04-22T18:22:28.000+01:00",
+      "word_count": 1145,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "confidence"
+      ],
+      "link_count": 13,
+      "image_count": 4,
+      "flesch_reading_ease": 70.4
+    },
+    {
+      "id": "66019ec62787e90001ad3eee",
+      "title": "Conformity",
+      "slug": "conformity",
+      "url": "https://pete.news/hellocomputer/conformity/",
+      "published_at": "2022-04-29T15:35:37.000+01:00",
+      "word_count": 1118,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "self doubt"
+      ],
+      "link_count": 19,
+      "image_count": 4,
+      "flesch_reading_ease": 66.9
+    },
+    {
+      "id": "66019ec62787e90001ad3eef",
+      "title": "Apple AirPods Pro thoughts",
+      "slug": "apple-airpods-pro-thoughts",
+      "url": "https://pete.news/hellocomputer/apple-airpods-pro-thoughts/",
+      "published_at": "2022-05-07T15:07:04.000+01:00",
+      "word_count": 1924,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "airpods",
+        "apple",
+        "Autism",
+        "sensory issues",
+        "technology"
+      ],
+      "link_count": 11,
+      "image_count": 5,
+      "flesch_reading_ease": 67.3
+    },
+    {
+      "id": "66019ec62787e90001ad3ef0",
+      "title": "Goodbye iPod",
+      "slug": "goodbye-ipod",
+      "url": "https://pete.news/hellocomputer/goodbye-ipod/",
+      "published_at": "2022-05-13T22:09:02.000+01:00",
+      "word_count": 1144,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "apple",
+        "Autism",
+        "Gear",
+        "ipod",
+        "sensory issues",
+        "technology"
+      ],
+      "link_count": 15,
+      "image_count": 4,
+      "flesch_reading_ease": 69.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ef1",
+      "title": "Is skinny dipping good for mental health?",
+      "slug": "is-skinny-dipping-good-for-mental-health",
+      "url": "https://pete.news/hellocomputer/is-skinny-dipping-good-for-mental-health/",
+      "published_at": "2022-05-22T15:41:35.000+01:00",
+      "word_count": 1352,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "mental health",
+        "nature",
+        "skinny dipping",
+        "swimming"
+      ],
+      "link_count": 19,
+      "image_count": 3,
+      "flesch_reading_ease": 65.0
+    },
+    {
+      "id": "66019ec62787e90001ad3ef2",
+      "title": "Apple Design Award Finalists",
+      "slug": "apple-design-award-finalists",
+      "url": "https://pete.news/hellocomputer/apple-design-award-finalists/",
+      "published_at": "2022-06-03T18:30:09.000+01:00",
+      "word_count": 1060,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "apple",
+        "apps"
+      ],
+      "link_count": 32,
+      "image_count": 3,
+      "flesch_reading_ease": 58.5
+    },
+    {
+      "id": "66019ec62787e90001ad3ef3",
+      "title": "WWDC 2022",
+      "slug": "wwdc-2022",
+      "url": "https://pete.news/hellocomputer/wwdc-2022/",
+      "published_at": "2022-06-12T21:17:15.000+01:00",
+      "word_count": 1721,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "apple",
+        "ios",
+        "wwdc"
+      ],
+      "link_count": 18,
+      "image_count": 3,
+      "flesch_reading_ease": 65.3
+    },
+    {
+      "id": "66019ec62787e90001ad3ef4",
+      "title": "How do I know I’m a photographer?",
+      "slug": "how-do-i-know-im-a-photographer",
+      "url": "https://pete.news/hellocomputer/how-do-i-know-im-a-photographer/",
+      "published_at": "2022-06-17T14:00:59.000+01:00",
+      "word_count": 775,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "dopamine",
+        "focus",
+        "interests",
+        "object permanance",
+        "passions",
+        "photography"
+      ],
+      "link_count": 14,
+      "image_count": 3,
+      "flesch_reading_ease": 69.3
+    },
+    {
+      "id": "66019ec62787e90001ad3ef5",
+      "title": "Autistic Pride in 2022?",
+      "slug": "autistic-pride-in-2022",
+      "url": "https://pete.news/hellocomputer/autistic-pride-in-2022/",
+      "published_at": "2022-06-25T15:16:48.000+01:00",
+      "word_count": 614,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "pride"
+      ],
+      "link_count": 11,
+      "image_count": 3,
+      "flesch_reading_ease": 71.6
+    },
+    {
+      "id": "66019ec62787e90001ad3ef6",
+      "title": "How Linkin Park saved me!",
+      "slug": "how-linkin-park-saved-me",
+      "url": "https://pete.news/hellocomputer/how-linkin-park-saved-me/",
+      "published_at": "2022-07-02T14:19:18.000+01:00",
+      "word_count": 903,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "depression"
+      ],
+      "link_count": 18,
+      "image_count": 3,
+      "flesch_reading_ease": 74.2
+    },
+    {
+      "id": "66019ec62787e90001ad3ef7",
+      "title": "Non-binary not cross dressing",
+      "slug": "non-binary-not-cross-dressing",
+      "url": "https://pete.news/hellocomputer/non-binary-not-cross-dressing/",
+      "published_at": "2022-07-08T17:32:13.000+01:00",
+      "word_count": 722,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "cross dressing",
+        "identity",
+        "non-binary",
+        "trans"
+      ],
+      "link_count": 17,
+      "image_count": 4,
+      "flesch_reading_ease": 70.3
+    },
+    {
+      "id": "66019ec62787e90001ad3ef8",
+      "title": "My first year in my non-binary finery",
+      "slug": "my-first-year-in-my-non-binary-finery",
+      "url": "https://pete.news/hellocomputer/my-first-year-in-my-non-binary-finery/",
+      "published_at": "2022-07-17T14:12:29.000+01:00",
+      "word_count": 1972,
+      "reading_time_minutes": 9,
+      "tags": [
+        "HelloComputer",
+        "gender",
+        "identity",
+        "non-binary",
+        "yearly review"
+      ],
+      "link_count": 17,
+      "image_count": 6,
+      "flesch_reading_ease": 73.9
+    },
+    {
+      "id": "66019ec62787e90001ad3ef9",
+      "title": "Some like it hot",
+      "slug": "some-like-it-hot",
+      "url": "https://pete.news/hellocomputer/some-like-it-hot/",
+      "published_at": "2022-07-22T14:00:49.000+01:00",
+      "word_count": 403,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "heat"
+      ],
+      "link_count": 10,
+      "image_count": 0,
+      "flesch_reading_ease": 65.9
+    },
+    {
+      "id": "66019ec62787e90001ad3efa",
+      "title": "Reducing festival anxiety",
+      "slug": "reducing-festival-anxiety",
+      "url": "https://pete.news/hellocomputer/reducing-festival-anxiety/",
+      "published_at": "2022-07-31T18:59:38.000+01:00",
+      "word_count": 1939,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "Autism",
+        "festival",
+        "non-binary"
+      ],
+      "link_count": 14,
+      "image_count": 5,
+      "flesch_reading_ease": 73.0
+    },
+    {
+      "id": "66019ec62787e90001ad3efb",
+      "title": "Attending Pride as a non-binary photographer",
+      "slug": "attending-pride-as-a-non-binary-photographer",
+      "url": "https://pete.news/hellocomputer/attending-pride-as-a-non-binary-photographer/",
+      "published_at": "2022-08-06T17:42:09.000+01:00",
+      "word_count": 1188,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "non-binary",
+        "photography",
+        "pride"
+      ],
+      "link_count": 11,
+      "image_count": 4,
+      "flesch_reading_ease": 72.5
+    },
+    {
+      "id": "66019ec62787e90001ad3f02",
+      "title": "Illogical panic",
+      "slug": "illogical-panic",
+      "url": "https://pete.news/hellocomputer/illogical-panic/",
+      "published_at": "2022-08-13T16:21:35.000+01:00",
+      "word_count": 1268,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "Autism",
+        "fear",
+        "panic",
+        "swimming"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 82.0
+    },
+    {
+      "id": "66019ec62787e90001ad3f03",
+      "title": "Content warning: Suicide.",
+      "slug": "content-warning-suicide",
+      "url": "https://pete.news/hellocomputer/content-warning-suicide/",
+      "published_at": "2022-08-20T21:01:17.000+01:00",
+      "word_count": 1066,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "suicide"
+      ],
+      "link_count": 19,
+      "image_count": 1,
+      "flesch_reading_ease": 75.5
+    },
+    {
+      "id": "66019ec62787e90001ad3f04",
+      "title": "4th anniversary of my autism diagnosis",
+      "slug": "4th-anniversary-of-my-autism-diagnosis",
+      "url": "https://pete.news/hellocomputer/4th-anniversary-of-my-autism-diagnosis/",
+      "published_at": "2022-08-26T15:00:00.000+01:00",
+      "word_count": 1062,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "autistic",
+        "yearly review"
+      ],
+      "link_count": 5,
+      "image_count": 0,
+      "flesch_reading_ease": 76.7
+    },
+    {
+      "id": "66019ec62787e90001ad3f05",
+      "title": "Trans hate crimes rising",
+      "slug": "trans-hate-crimes-rising",
+      "url": "https://pete.news/hellocomputer/trans-hate-crimes-rising/",
+      "published_at": "2022-09-03T18:35:55.000+01:00",
+      "word_count": 457,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "crime",
+        "trans"
+      ],
+      "link_count": 6,
+      "image_count": 0,
+      "flesch_reading_ease": 62.2
+    },
+    {
+      "id": "66019ec62787e90001ad3f06",
+      "title": "Gifts and Executive Function Disorder",
+      "slug": "gifts-and-executive-function-disorder",
+      "url": "https://pete.news/hellocomputer/gifts-and-executive-function-disorder/",
+      "published_at": "2022-09-23T21:40:03.000+01:00",
+      "word_count": 636,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "clutter",
+        "executive function disorder",
+        "gifts"
+      ],
+      "link_count": 6,
+      "image_count": 0,
+      "flesch_reading_ease": 69.9
+    },
+    {
+      "id": "66019ec62787e90001ad3f07",
+      "title": "What it’s like some days",
+      "slug": "what-its-like-some-days",
+      "url": "https://pete.news/hellocomputer/what-its-like-some-days/",
+      "published_at": "2022-10-03T00:05:00.000+01:00",
+      "word_count": 647,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "non-binary",
+        "trans"
+      ],
+      "link_count": 3,
+      "image_count": 1,
+      "flesch_reading_ease": 63.4
+    },
+    {
+      "id": "66019ec62787e90001ad3f0a",
+      "title": "A painful analogy",
+      "slug": "a-painful-analogy",
+      "url": "https://pete.news/hellocomputer/a-painful-analogy/",
+      "published_at": "2022-10-07T20:00:00.000+01:00",
+      "word_count": 676,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "back pain",
+        "clueless",
+        "injury",
+        "mental health",
+        "physical health"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 80.6
+    },
+    {
+      "id": "66019ec62787e90001ad3f0b",
+      "title": "Technology to travel with",
+      "slug": "technology-to-travel-with",
+      "url": "https://pete.news/hellocomputer/technology-to-travel-with/",
+      "published_at": "2022-10-14T22:03:56.000+01:00",
+      "word_count": 1792,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "europe",
+        "Gear",
+        "ios",
+        "iphone",
+        "travel"
+      ],
+      "link_count": 2,
+      "image_count": 0,
+      "flesch_reading_ease": 71.4
+    },
+    {
+      "id": "66019ec62787e90001ad3f0c",
+      "title": "A week as a man",
+      "slug": "a-week-as-a-man",
+      "url": "https://pete.news/hellocomputer/a-week-as-a-man/",
+      "published_at": "2022-10-22T22:00:00.000+01:00",
+      "word_count": 555,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "gender",
+        "non-binary"
+      ],
+      "link_count": 1,
+      "image_count": 0,
+      "flesch_reading_ease": 81.4
+    },
+    {
+      "id": "66019ec62787e90001ad3f0d",
+      "title": "What’s it like to wear a skirt as a non-binary person?",
+      "slug": "whats-it-like-to-wear-a-skirt-as-a-non-binary-person",
+      "url": "https://pete.news/hellocomputer/whats-it-like-to-wear-a-skirt-as-a-non-binary-person/",
+      "published_at": "2022-10-30T15:14:52.000+00:00",
+      "word_count": 760,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "biggotry",
+        "gender",
+        "non-binary",
+        "skirts"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 80.0
+    },
+    {
+      "id": "66019ec62787e90001ad3f0e",
+      "title": "An autistic person travels to Europe – Part 1",
+      "slug": "an-autistic-person-travels-to-europe-part-1",
+      "url": "https://pete.news/hellocomputer/an-autistic-person-travels-to-europe-part-1/",
+      "published_at": "2022-11-05T15:23:46.000+00:00",
+      "word_count": 929,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "autistic",
+        "holiday",
+        "travel"
+      ],
+      "link_count": 8,
+      "image_count": 0,
+      "flesch_reading_ease": 67.5
+    },
+    {
+      "id": "66019ec62787e90001ad3f0f",
+      "title": "An autistic person travels to Europe – Part 2",
+      "slug": "an-autistic-person-travels-to-europe-part-2",
+      "url": "https://pete.news/hellocomputer/an-autistic-person-travels-to-europe-part-2/",
+      "published_at": "2022-11-11T19:44:47.000+00:00",
+      "word_count": 555,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "disability",
+        "holiday",
+        "invisible disability",
+        "travel"
+      ],
+      "link_count": 3,
+      "image_count": 0,
+      "flesch_reading_ease": 71.6
+    },
+    {
+      "id": "66019ec62787e90001ad3f10",
+      "title": "An autistic person travels to Europe – Part 3",
+      "slug": "an-autistic-person-travels-to-europe-part-3",
+      "url": "https://pete.news/hellocomputer/an-autistic-person-travels-to-europe-part-3/",
+      "published_at": "2022-11-18T20:55:03.000+00:00",
+      "word_count": 739,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "holiday",
+        "travel"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 73.7
+    },
+    {
+      "id": "66019ec62787e90001ad3f11",
+      "title": "An autistic person travels to Europe – Part 4",
+      "slug": "an-autistic-person-travels-to-europe-part-4",
+      "url": "https://pete.news/hellocomputer/an-autistic-person-travels-to-europe-part-4/",
+      "published_at": "2022-11-25T14:00:00.000+00:00",
+      "word_count": 381,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "hidden disability",
+        "holiday",
+        "travel"
+      ],
+      "link_count": 6,
+      "image_count": 0,
+      "flesch_reading_ease": 66.7
+    },
+    {
+      "id": "66019ec62787e90001ad3f12",
+      "title": "What even is this time of year?",
+      "slug": "what-even-is-this-time-of-year",
+      "url": "https://pete.news/hellocomputer/what-even-is-this-time-of-year/",
+      "published_at": "2022-12-02T18:01:22.000+00:00",
+      "word_count": 931,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "christmas"
+      ],
+      "link_count": 6,
+      "image_count": 0,
+      "flesch_reading_ease": 70.9
+    },
+    {
+      "id": "66019ec62787e90001ad3f13",
+      "title": "Was my camera an early stimming toy?",
+      "slug": "was-my-camera-an-early-stimming-toy",
+      "url": "https://pete.news/hellocomputer/was-my-camera-an-early-stimming-toy/",
+      "published_at": "2022-12-09T20:42:25.000+00:00",
+      "word_count": 1031,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "photography"
+      ],
+      "link_count": 0,
+      "image_count": 4,
+      "flesch_reading_ease": 68.4
+    },
+    {
+      "id": "66019ec62787e90001ad3f15",
+      "title": "Happy Queermas",
+      "slug": "happy-queermas",
+      "url": "https://pete.news/hellocomputer/happy-queermas/",
+      "published_at": "2022-12-23T18:27:40.000+00:00",
+      "word_count": 310,
+      "reading_time_minutes": 1,
+      "tags": [
+        "HelloComputer",
+        "christmas",
+        "LGBTQ+",
+        "queermas"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 74.1
+    },
+    {
+      "id": "66019ec62787e90001ad3f16",
+      "title": "Happy Queermas?",
+      "slug": "queermas-depression",
+      "url": "https://pete.news/hellocomputer/queermas-depression/",
+      "published_at": "2022-12-30T14:00:00.000+00:00",
+      "word_count": 175,
+      "reading_time_minutes": 1,
+      "tags": [
+        "HelloComputer",
+        "christmas",
+        "depression"
+      ],
+      "link_count": 5,
+      "image_count": 0,
+      "flesch_reading_ease": 72.7
+    },
+    {
+      "id": "66019ec62787e90001ad3f17",
+      "title": "Hello 2023",
+      "slug": "new-year-in-january-is-bad",
+      "url": "https://pete.news/hellocomputer/new-year-in-january-is-bad/",
+      "published_at": "2023-01-06T22:06:21.000+00:00",
+      "word_count": 591,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "mental health",
+        "new year"
+      ],
+      "link_count": 4,
+      "image_count": 0,
+      "flesch_reading_ease": 75.2
+    },
+    {
+      "id": "66019ec62787e90001ad3f18",
+      "title": "Yearly Theme Review",
+      "slug": "yearly-theme-review",
+      "url": "https://pete.news/hellocomputer/yearly-theme-review/",
+      "published_at": "2023-01-13T21:30:05.000+00:00",
+      "word_count": 937,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "queer",
+        "yearly review",
+        "yearly theme"
+      ],
+      "link_count": 6,
+      "image_count": 0,
+      "flesch_reading_ease": 72.8
+    },
+    {
+      "id": "66019ec62787e90001ad3f19",
+      "title": "So long Twitter",
+      "slug": "so-long-twitter",
+      "url": "https://pete.news/hellocomputer/so-long-twitter/",
+      "published_at": "2023-01-20T16:30:32.000+00:00",
+      "word_count": 730,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "mental health",
+        "social media",
+        "twitter"
+      ],
+      "link_count": 4,
+      "image_count": 1,
+      "flesch_reading_ease": 71.8
+    },
+    {
+      "id": "66019ec62787e90001ad3f1a",
+      "title": "Can AI help with mental health?",
+      "slug": "can-ai-help-with-mental-health",
+      "url": "https://pete.news/hellocomputer/can-ai-help-with-mental-health/",
+      "published_at": "2023-01-27T20:28:28.000+00:00",
+      "word_count": 1470,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "ai",
+        "mental health"
+      ],
+      "link_count": 5,
+      "image_count": 0,
+      "flesch_reading_ease": 51.6
+    },
+    {
+      "id": "66019ec62787e90001ad3f1b",
+      "title": "3rd anniversary of cold water swimming",
+      "slug": "3rd-anniversary-of-cold-water-swimming",
+      "url": "https://pete.news/hellocomputer/3rd-anniversary-of-cold-water-swimming/",
+      "published_at": "2023-02-04T20:18:10.000+00:00",
+      "word_count": 1216,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "Autism",
+        "autistic",
+        "depression",
+        "identity",
+        "non-binary",
+        "swimming",
+        "trans"
+      ],
+      "link_count": 7,
+      "image_count": 4,
+      "flesch_reading_ease": 77.1
+    },
+    {
+      "id": "66019ec62787e90001ad3f1c",
+      "title": "Who am I? Batman? No, I’m not Batman",
+      "slug": "who-am-i-batman-no-im-not-batman",
+      "url": "https://pete.news/hellocomputer/who-am-i-batman-no-im-not-batman/",
+      "published_at": "2023-02-11T10:00:00.000+00:00",
+      "word_count": 841,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "mental health"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 71.7
+    },
+    {
+      "id": "66019ec62787e90001ad3f1d",
+      "title": "Brianna Ghey Vigil in Liverpool",
+      "slug": "brianna-ghey-vigil-in-liverpool",
+      "url": "https://pete.news/hellocomputer/brianna-ghey-vigil-in-liverpool/",
+      "published_at": "2023-02-15T19:35:26.000+00:00",
+      "word_count": 359,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Liverpool",
+        "non-binary",
+        "trans",
+        "vigil"
+      ],
+      "link_count": 3,
+      "image_count": 18,
+      "flesch_reading_ease": 76.8
+    },
+    {
+      "id": "66019ec62787e90001ad3f1f",
+      "title": "Shaming myself into the closet",
+      "slug": "shaming-myself-into-the-closet",
+      "url": "https://pete.news/hellocomputer/shaming-myself-into-the-closet/",
+      "published_at": "2023-02-24T17:02:01.000+00:00",
+      "word_count": 543,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "bigotry",
+        "non-binary",
+        "trans",
+        "victim shaming"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 81.1
+    },
+    {
+      "id": "66019ec62787e90001ad3f20",
+      "title": "The world returned to normal and forgot about disabled folk",
+      "slug": "the-world-returned-to-normal-and-forgot-about-disabled-folk",
+      "url": "https://pete.news/hellocomputer/the-world-returned-to-normal-and-forgot-about-disabled-folk/",
+      "published_at": "2023-03-04T17:50:22.000+00:00",
+      "word_count": 1172,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "accessibility",
+        "Autism",
+        "disability"
+      ],
+      "link_count": 2,
+      "image_count": 0,
+      "flesch_reading_ease": 73.2
+    },
+    {
+      "id": "66019ec62787e90001ad3f21",
+      "title": "Things I can do",
+      "slug": "things-i-can-do",
+      "url": "https://pete.news/hellocomputer/things-i-can-do/",
+      "published_at": "2023-03-11T21:30:59.000+00:00",
+      "word_count": 725,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "photography",
+        "swimming"
+      ],
+      "link_count": 4,
+      "image_count": 0,
+      "flesch_reading_ease": 68.3
+    },
+    {
+      "id": "66019ec62787e90001ad3f22",
+      "title": "The Guardian has declared Wild Swimming dead. Oh noes!",
+      "slug": "the-guardian-has-declared-wild-swimming-dead-oh-noes",
+      "url": "https://pete.news/hellocomputer/the-guardian-has-declared-wild-swimming-dead-oh-noes/",
+      "published_at": "2023-03-17T18:14:17.000+00:00",
+      "word_count": 692,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "mental health",
+        "swimming"
+      ],
+      "link_count": 9,
+      "image_count": 0,
+      "flesch_reading_ease": 64.0
+    },
+    {
+      "id": "66019ec62787e90001ad3f23",
+      "title": "Love hurts haters brains",
+      "slug": "love-hurts-haters-brains",
+      "url": "https://pete.news/hellocomputer/love-hurts-haters-brains/",
+      "published_at": "2023-03-24T15:23:19.000+00:00",
+      "word_count": 497,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "fear",
+        "positivity"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 71.0
+    },
+    {
+      "id": "66019ec62787e90001ad3f24",
+      "title": "Autism Acceptance and Trans Visibility",
+      "slug": "autism-acceptance-and-trans-visibility",
+      "url": "https://pete.news/hellocomputer/autism-acceptance-and-trans-visibility/",
+      "published_at": "2023-04-02T23:07:10.000+01:00",
+      "word_count": 609,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "non-binary",
+        "trans"
+      ],
+      "link_count": 2,
+      "image_count": 0,
+      "flesch_reading_ease": 68.9
+    },
+    {
+      "id": "66019ec62787e90001ad3f25",
+      "title": "The ups and downs of daily Trans / non-binary visibility.",
+      "slug": "the-ups-and-downs-of-daily-trans-non-binary-visibility",
+      "url": "https://pete.news/hellocomputer/the-ups-and-downs-of-daily-trans-non-binary-visibility/",
+      "published_at": "2023-04-09T19:38:32.000+01:00",
+      "word_count": 262,
+      "reading_time_minutes": 1,
+      "tags": [
+        "HelloComputer",
+        "tdov",
+        "trans",
+        "transphobia",
+        "visibility"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 62.9
+    },
+    {
+      "id": "66019ec62787e90001ad3f26",
+      "title": "Ruminating on rumination",
+      "slug": "ruminating-on-rumination",
+      "url": "https://pete.news/hellocomputer/ruminating-on-rumination/",
+      "published_at": "2023-04-16T22:18:52.000+01:00",
+      "word_count": 659,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "decision making",
+        "rumination"
+      ],
+      "link_count": 1,
+      "image_count": 0,
+      "flesch_reading_ease": 74.2
+    },
+    {
+      "id": "66019ec62787e90001ad3f27",
+      "title": "Stay Queer. No matter war.",
+      "slug": "stay-queer-no-matter-war",
+      "url": "https://pete.news/hellocomputer/stay-queer-no-matter-war/",
+      "published_at": "2023-04-23T14:37:16.000+01:00",
+      "word_count": 599,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "photography",
+        "queer",
+        "ukraine"
+      ],
+      "link_count": 2,
+      "image_count": 4,
+      "flesch_reading_ease": 68.9
+    },
+    {
+      "id": "66019ec62787e90001ad3f28",
+      "title": "Is emotion communicable?",
+      "slug": "is-emotion-communicable",
+      "url": "https://pete.news/hellocomputer/is-emotion-communicable/",
+      "published_at": "2023-04-30T15:00:00.000+01:00",
+      "word_count": 674,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "emotion",
+        "social media"
+      ],
+      "link_count": 6,
+      "image_count": 0,
+      "flesch_reading_ease": 68.0
+    },
+    {
+      "id": "66019ec62787e90001ad3f29",
+      "title": "Eurovision",
+      "slug": "eurovision",
+      "url": "https://pete.news/hellocomputer/eurovision/",
+      "published_at": "2023-05-08T17:52:00.000+01:00",
+      "word_count": 257,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer"
+      ],
+      "link_count": 16,
+      "image_count": 4,
+      "flesch_reading_ease": 64.3
+    },
+    {
+      "id": "66019ec62787e90001ad3f2a",
+      "title": "Embracing Eurovision",
+      "slug": "embracing-eurovision",
+      "url": "https://pete.news/hellocomputer/embracing-eurovision/",
+      "published_at": "2023-05-15T19:41:58.000+01:00",
+      "word_count": 432,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "Autism",
+        "photography"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 74.6
+    },
+    {
+      "id": "66019ec62787e90001ad3f2b",
+      "title": "Attending Eurovision as a non-binary person",
+      "slug": "youre-a-vision-at-eurovision",
+      "url": "https://pete.news/hellocomputer/youre-a-vision-at-eurovision/",
+      "published_at": "2023-05-21T15:00:00.000+01:00",
+      "word_count": 905,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "eurovision",
+        "identity",
+        "non-binary",
+        "trans"
+      ],
+      "link_count": 1,
+      "image_count": 7,
+      "flesch_reading_ease": 73.3
+    },
+    {
+      "id": "66019ec62787e90001ad3f2c",
+      "title": "An evening of life drawing and focus",
+      "slug": "an-evening-of-life-drawing-and-focus",
+      "url": "https://pete.news/hellocomputer/an-evening-of-life-drawing-and-focus/",
+      "published_at": "2023-05-28T15:00:00.000+01:00",
+      "word_count": 757,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "art",
+        "art therapy",
+        "Life drawing",
+        "nudity"
+      ],
+      "link_count": 1,
+      "image_count": 1,
+      "flesch_reading_ease": 75.9
+    },
+    {
+      "id": "66019ec62787e90001ad3f2d",
+      "title": "Pride Month",
+      "slug": "pride-month",
+      "url": "https://pete.news/hellocomputer/pride-month/",
+      "published_at": "2023-06-04T21:53:26.000+01:00",
+      "word_count": 207,
+      "reading_time_minutes": 1,
+      "tags": [
+        "HelloComputer",
+        "art",
+        "LGBTQ+",
+        "pride month"
+      ],
+      "link_count": 1,
+      "image_count": 2,
+      "flesch_reading_ease": 83.9
+    },
+    {
+      "id": "66019ec62787e90001ad3f2e",
+      "title": "Apple Vision Pro from an autistic ADHD perspective",
+      "slug": "apple-vision-pro-from-an-autistic-adhd-perspective",
+      "url": "https://pete.news/hellocomputer/apple-vision-pro-from-an-autistic-adhd-perspective/",
+      "published_at": "2023-06-11T13:25:26.000+01:00",
+      "word_count": 1116,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "apple",
+        "augmented reality",
+        "Autism",
+        "technology",
+        "wwdc"
+      ],
+      "link_count": 2,
+      "image_count": 0,
+      "flesch_reading_ease": 69.4
+    },
+    {
+      "id": "66019ec62787e90001ad3f2f",
+      "title": "Autism, anxiety and wild swimming",
+      "slug": "autism-anxiety-and-wild-swimming",
+      "url": "https://pete.news/hellocomputer/autism-anxiety-and-wild-swimming/",
+      "published_at": "2023-06-25T18:16:49.000+01:00",
+      "word_count": 783,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "swimming"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 81.0
+    },
+    {
+      "id": "66019ec62787e90001ad3f30",
+      "title": "Should I be angry at how school failed me?",
+      "slug": "should-i-be-angry-at-how-school-failed-me",
+      "url": "https://pete.news/hellocomputer/should-i-be-angry-at-how-school-failed-me/",
+      "published_at": "2023-07-02T15:00:00.000+01:00",
+      "word_count": 925,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "autistic",
+        "education",
+        "neurodiversity",
+        "school"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 74.7
+    },
+    {
+      "id": "66019ec62787e90001ad3f31",
+      "title": "Swimming anxiety",
+      "slug": "swimming-anxiety",
+      "url": "https://pete.news/hellocomputer/swimming-anxiety/",
+      "published_at": "2023-07-10T21:12:43.000+01:00",
+      "word_count": 752,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "swimming"
+      ],
+      "link_count": 3,
+      "image_count": 0,
+      "flesch_reading_ease": 76.0
+    },
+    {
+      "id": "66019ec62787e90001ad3f32",
+      "title": "My default is AHHHHHHHH. Can I change that?",
+      "slug": "my-default-is-ahhhhhhhh-can-i-change-that",
+      "url": "https://pete.news/hellocomputer/my-default-is-ahhhhhhhh-can-i-change-that/",
+      "published_at": "2023-07-16T15:00:00.000+01:00",
+      "word_count": 1062,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "mental health",
+        "swimming"
+      ],
+      "link_count": 8,
+      "image_count": 0,
+      "flesch_reading_ease": 70.1
+    },
+    {
+      "id": "66019ec62787e90001ad3f33",
+      "title": "Festival anxiety",
+      "slug": "festival-anxiety",
+      "url": "https://pete.news/hellocomputer/festival-anxiety/",
+      "published_at": "2023-07-30T15:35:21.000+01:00",
+      "word_count": 1000,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "bluedot",
+        "camping",
+        "festival"
+      ],
+      "link_count": 0,
+      "image_count": 1,
+      "flesch_reading_ease": 74.9
+    },
+    {
+      "id": "66019ec62787e90001ad3f34",
+      "title": "Daydreaming",
+      "slug": "daydreaming",
+      "url": "https://pete.news/hellocomputer/daydreaming/",
+      "published_at": "2023-08-06T15:56:25.000+01:00",
+      "word_count": 150,
+      "reading_time_minutes": 1,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "daydream"
+      ],
+      "link_count": 0,
+      "image_count": 0,
+      "flesch_reading_ease": 75.1
+    },
+    {
+      "id": "66019ec62787e90001ad3f35",
+      "title": "Being interviewed for a national newspaper about anxiety",
+      "slug": "being-interviewed-for-a-national-newspaper-about-anxiety",
+      "url": "https://pete.news/hellocomputer/being-interviewed-for-a-national-newspaper-about-anxiety/",
+      "published_at": "2023-08-13T15:00:00.000+01:00",
+      "word_count": 799,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "swimming"
+      ],
+      "link_count": 1,
+      "image_count": 0,
+      "flesch_reading_ease": 67.4
+    },
+    {
+      "id": "66019ec62787e90001ad3f36",
+      "title": "I put my arse in a thong for research purposes",
+      "slug": "i-put-my-arse-in-a-thong-for-science",
+      "url": "https://pete.news/hellocomputer/i-put-my-arse-in-a-thong-for-science/",
+      "published_at": "2023-08-27T19:19:46.000+01:00",
+      "word_count": 995,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "beach",
+        "body",
+        "confidence",
+        "swimming",
+        "thong",
+        "TikTok"
+      ],
+      "link_count": 4,
+      "image_count": 0,
+      "flesch_reading_ease": 74.6
+    },
+    {
+      "id": "66019ec62787e90001ad3e6e",
+      "title": "I can't do that...",
+      "slug": "i-cant-do-that",
+      "url": "https://pete.news/hellocomputer/i-cant-do-that/",
+      "published_at": "2023-09-03T20:02:34.000+01:00",
+      "word_count": 961,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 23,
+      "image_count": 4,
+      "flesch_reading_ease": 78.7
+    },
+    {
+      "id": "66019ec62787e90001ad3e6d",
+      "title": "Have I found a way to deal with anxiety?",
+      "slug": "have-i-found-a-way-to-deal-with-anxiety",
+      "url": "https://pete.news/hellocomputer/have-i-found-a-way-to-deal-with-anxiety/",
+      "published_at": "2023-09-10T20:01:21.000+01:00",
+      "word_count": 909,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 25,
+      "image_count": 4,
+      "flesch_reading_ease": 70.3
+    },
+    {
+      "id": "66019ec62787e90001ad3e6c",
+      "title": "iOS 17 from a neurodivergent perspective",
+      "slug": "ios-17-from-a-neurodivergent-perspective",
+      "url": "https://pete.news/hellocomputer/ios-17-from-a-neurodivergent-perspective/",
+      "published_at": "2023-09-17T19:43:36.000+01:00",
+      "word_count": 1760,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 24,
+      "image_count": 4,
+      "flesch_reading_ease": 63.8
+    },
+    {
+      "id": "66019ec62787e90001ad3e6b",
+      "title": "With great power, comes no future",
+      "slug": "with-great-power-comes-no-future",
+      "url": "https://pete.news/hellocomputer/with-great-power-comes-no-future/",
+      "published_at": "2023-09-24T17:54:46.000+01:00",
+      "word_count": 759,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 19,
+      "image_count": 4,
+      "flesch_reading_ease": 66.5
+    },
+    {
+      "id": "66019ec62787e90001ad3e6a",
+      "title": "Getting my ADHD diagnosis",
+      "slug": "getting-my-adhd-diagnosis",
+      "url": "https://pete.news/hellocomputer/getting-my-adhd-diagnosis/",
+      "published_at": "2023-10-01T14:01:58.000+01:00",
+      "word_count": 781,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Titration",
+        "ADHD Diagnosis",
+        "Newsletter"
+      ],
+      "link_count": 13,
+      "image_count": 4,
+      "flesch_reading_ease": 68.0
+    },
+    {
+      "id": "66019ec62787e90001ad3e69",
+      "title": "Managing money with ADHD",
+      "slug": "managing-money-with-adhd",
+      "url": "https://pete.news/hellocomputer/managing-money-with-adhd/",
+      "published_at": "2023-10-08T21:02:47.000+01:00",
+      "word_count": 1338,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 43,
+      "image_count": 4,
+      "flesch_reading_ease": 63.6
+    },
+    {
+      "id": "66019ec62787e90001ad3e68",
+      "title": "Identity, family and adoption",
+      "slug": "identity-family-and-adoption",
+      "url": "https://pete.news/hellocomputer/identity-family-and-adoption/",
+      "published_at": "2023-10-15T14:02:17.000+01:00",
+      "word_count": 865,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 21,
+      "image_count": 4,
+      "flesch_reading_ease": 67.6
+    },
+    {
+      "id": "66019ec62787e90001ad3e67",
+      "title": "Autism and ADHD",
+      "slug": "autism-and-adhd",
+      "url": "https://pete.news/hellocomputer/autism-and-adhd/",
+      "published_at": "2023-10-22T14:00:54.000+01:00",
+      "word_count": 749,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 23,
+      "image_count": 4,
+      "flesch_reading_ease": 66.6
+    },
+    {
+      "id": "66019ec62787e90001ad3e66",
+      "title": "Blocking distractions",
+      "slug": "blocking-distractions",
+      "url": "https://pete.news/hellocomputer/blocking-distractions/",
+      "published_at": "2023-10-29T14:01:12.000+00:00",
+      "word_count": 851,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 28,
+      "image_count": 5,
+      "flesch_reading_ease": 64.0
+    },
+    {
+      "id": "66019ec62787e90001ad3e65",
+      "title": "Moon migraines",
+      "slug": "moon-migraines",
+      "url": "https://pete.news/hellocomputer/moon-migraines/",
+      "published_at": "2023-11-05T19:56:10.000+00:00",
+      "word_count": 310,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 18,
+      "image_count": 4,
+      "flesch_reading_ease": 78.4
+    },
+    {
+      "id": "66019ec62787e90001ad3e64",
+      "title": "Do I have time left for a career?",
+      "slug": "do-i-have-time-left-for-a-career",
+      "url": "https://pete.news/hellocomputer/do-i-have-time-left-for-a-career/",
+      "published_at": "2023-11-12T18:11:08.000+00:00",
+      "word_count": 675,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 20,
+      "image_count": 4,
+      "flesch_reading_ease": 70.8
+    },
+    {
+      "id": "66019ec62787e90001ad3e63",
+      "title": "Trans Awareness Week 2023",
+      "slug": "trans-awareness-week-2023",
+      "url": "https://pete.news/hellocomputer/trans-awareness-week-2023/",
+      "published_at": "2023-11-19T14:00:40.000+00:00",
+      "word_count": 687,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 22,
+      "image_count": 4,
+      "flesch_reading_ease": 73.4
+    },
+    {
+      "id": "66019ec62787e90001ad3e62",
+      "title": "Depression. What? What?! WHAT?!",
+      "slug": "depression-what-what-what",
+      "url": "https://pete.news/hellocomputer/depression-what-what-what/",
+      "published_at": "2023-11-26T19:45:36.000+00:00",
+      "word_count": 1094,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 20,
+      "image_count": 4,
+      "flesch_reading_ease": 80.5
+    },
+    {
+      "id": "66019ec62787e90001ad3e60",
+      "title": "Is The Doctor neurodivergent?",
+      "slug": "is-the-doctor-neurodivergent",
+      "url": "https://pete.news/hellocomputer/is-the-doctor-neurodivergent/",
+      "published_at": "2023-12-03T17:08:11.000+00:00",
+      "word_count": 1179,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 14,
+      "image_count": 4,
+      "flesch_reading_ease": 65.9
+    },
+    {
+      "id": "66019ec62787e90001ad3e5f",
+      "title": "Seeing trans non-binary representation on prime-time TV in Doctor Who",
+      "slug": "seeing-trans-non-binary-representation",
+      "url": "https://pete.news/hellocomputer/seeing-trans-non-binary-representation/",
+      "published_at": "2023-12-10T16:01:59.000+00:00",
+      "word_count": 1310,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 14,
+      "image_count": 3,
+      "flesch_reading_ease": 75.6
+    },
+    {
+      "id": "66019ec62787e90001ad3e5e",
+      "title": "Autistic and struggling, or righteous and arrogant?",
+      "slug": "autistic-and-struggling-or-righteous",
+      "url": "https://pete.news/hellocomputer/autistic-and-struggling-or-righteous/",
+      "published_at": "2023-12-17T17:24:16.000+00:00",
+      "word_count": 1568,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 24,
+      "image_count": 4,
+      "flesch_reading_ease": 69.6
+    },
+    {
+      "id": "66019ec62787e90001ad3e5d",
+      "title": "Merry time of year",
+      "slug": "merry-time-of-year",
+      "url": "https://pete.news/hellocomputer/merry-time-of-year/",
+      "published_at": "2023-12-22T20:12:10.000+00:00",
+      "word_count": 266,
+      "reading_time_minutes": 1,
+      "tags": [
+        "HelloComputer",
+        "Newsletter"
+      ],
+      "link_count": 19,
+      "image_count": 0,
+      "flesch_reading_ease": 64.6
+    },
+    {
+      "id": "6601eeec2787e90001ad4c53",
+      "title": "Hello 2024",
+      "slug": "hello-2024",
+      "url": "https://pete.news/hellocomputer/hello-2024/",
+      "published_at": "2024-01-28T20:39:55.000+00:00",
+      "word_count": 485,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "2024"
+      ],
+      "link_count": 15,
+      "image_count": 4,
+      "flesch_reading_ease": 67.5
+    },
+    {
+      "id": "6601eeec2787e90001ad4c54",
+      "title": "2024's Yearly Theme",
+      "slug": "yearly-theme-for-2024",
+      "url": "https://pete.news/hellocomputer/yearly-theme-for-2024/",
+      "published_at": "2024-02-04T17:09:33.000+00:00",
+      "word_count": 844,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "2024",
+        "yearly theme",
+        "swimming",
+        "thong"
+      ],
+      "link_count": 7,
+      "image_count": 6,
+      "flesch_reading_ease": 83.4
+    },
+    {
+      "id": "6601eeec2787e90001ad4c55",
+      "title": "Two weeks on ADHD medication",
+      "slug": "two-weeks-on-adhd-medication",
+      "url": "https://pete.news/hellocomputer/two-weeks-on-adhd-medication/",
+      "published_at": "2024-02-11T16:02:57.000+00:00",
+      "word_count": 937,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Titration",
+        "ADHD Diagnosis",
+        "2024",
+        "adhd",
+        "Medication"
+      ],
+      "link_count": 7,
+      "image_count": 4,
+      "flesch_reading_ease": 72.6
+    },
+    {
+      "id": "6601eeec2787e90001ad4c62",
+      "title": "A 2 week review of NHS Hearing Aids",
+      "slug": "a-2-week-review-of-nhs-hearing-aids",
+      "url": "https://pete.news/hellocomputer/a-2-week-review-of-nhs-hearing-aids/",
+      "published_at": "2024-02-18T21:08:49.000+00:00",
+      "word_count": 712,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "2024",
+        "Hearing Aids"
+      ],
+      "link_count": 8,
+      "image_count": 5,
+      "flesch_reading_ease": 73.5
+    },
+    {
+      "id": "6601eeec2787e90001ad4c63",
+      "title": "30 days being sober",
+      "slug": "30-days-being-sober",
+      "url": "https://pete.news/hellocomputer/30-days-being-sober/",
+      "published_at": "2024-02-25T20:43:30.000+00:00",
+      "word_count": 612,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "2024",
+        "Sobriety",
+        "adhd"
+      ],
+      "link_count": 15,
+      "image_count": 4,
+      "flesch_reading_ease": 68.4
+    },
+    {
+      "id": "6601eeec2787e90001ad4c64",
+      "title": "If it’s not depression it’s anxiety",
+      "slug": "if-its-not-depression-its-anxiety",
+      "url": "https://pete.news/hellocomputer/if-its-not-depression-its-anxiety/",
+      "published_at": "2024-03-03T16:46:38.000+00:00",
+      "word_count": 645,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "2024",
+        "depression",
+        "anxiety"
+      ],
+      "link_count": 9,
+      "image_count": 4,
+      "flesch_reading_ease": 75.6
+    },
+    {
+      "id": "6601eeec2787e90001ad4c65",
+      "title": "Using labels as an excuse or explanation",
+      "slug": "using-labels-as-an-excuse-or-explanation",
+      "url": "https://pete.news/hellocomputer/using-labels-as-an-excuse-or-explanation/",
+      "published_at": "2024-03-10T17:51:52.000+00:00",
+      "word_count": 1121,
+      "reading_time_minutes": 5,
+      "tags": [
+        "adhd",
+        "HelloComputer",
+        "2024",
+        "Autism"
+      ],
+      "link_count": 19,
+      "image_count": 4,
+      "flesch_reading_ease": 49.8
+    },
+    {
+      "id": "6601eeec2787e90001ad4c66",
+      "title": "Going to a gig with ADHD",
+      "slug": "going-to-a-gig-with-adhd",
+      "url": "https://pete.news/hellocomputer/going-to-a-gig-with-adhd/",
+      "published_at": "2024-03-18T09:39:27.000+00:00",
+      "word_count": 411,
+      "reading_time_minutes": 3,
+      "tags": [
+        "adhd",
+        "HelloComputer",
+        "2024"
+      ],
+      "link_count": 3,
+      "image_count": 4,
+      "flesch_reading_ease": 84.3
+    },
+    {
+      "id": "6601eeec2787e90001ad4c67",
+      "title": "Being in the moment with ADHD and the Hokey Cokey",
+      "slug": "being-in-the-moment-with-adhd-and-the-hokey-cokey",
+      "url": "https://pete.news/hellocomputer/being-in-the-moment-with-adhd-and-the-hokey-cokey/",
+      "published_at": "2024-03-24T16:48:17.000+00:00",
+      "word_count": 993,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "2024",
+        "adhd"
+      ],
+      "link_count": 12,
+      "image_count": 6,
+      "flesch_reading_ease": 71.3
+    },
+    {
+      "id": "6609666504d9a80001728ef8",
+      "title": "The Easter Bunny is more accepted than pronouns",
+      "slug": "the-easter-bunny-is-more-accepted-than-pronouns",
+      "url": "https://pete.news/hellocomputer/the-easter-bunny-is-more-accepted-than-pronouns/",
+      "published_at": "2024-03-31T16:30:06.000+01:00",
+      "word_count": 615,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "tdov",
+        "trans"
+      ],
+      "link_count": 10,
+      "image_count": 4,
+      "flesch_reading_ease": 67.2
+    },
+    {
+      "id": "6611b183de2038000113bc02",
+      "title": "2 month review of ADHD medication",
+      "slug": "2-month-review-of-adhd-medication",
+      "url": "https://pete.news/hellocomputer/2-month-review-of-adhd-medication/",
+      "published_at": "2024-04-07T14:00:34.000+01:00",
+      "word_count": 716,
+      "reading_time_minutes": 4,
+      "tags": [
+        "Titration",
+        "ADHD Diagnosis",
+        "HelloComputer",
+        "adhd",
+        "Medication"
+      ],
+      "link_count": 9,
+      "image_count": 4,
+      "flesch_reading_ease": 73.8
+    },
+    {
+      "id": "661a8656196bb600013c6bc0",
+      "title": "Mens changing is upstairs, sir.",
+      "slug": "mens-changing-is-upstairs-sir",
+      "url": "https://pete.news/hellocomputer/mens-changing-is-upstairs-sir/",
+      "published_at": "2024-04-14T14:00:28.000+01:00",
+      "word_count": 649,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "trans",
+        "non-binary"
+      ],
+      "link_count": 8,
+      "image_count": 4,
+      "flesch_reading_ease": 71.2
+    },
+    {
+      "id": "66251a21b84e31000103eb1c",
+      "title": "I just got the Matrix - a message from 2004",
+      "slug": "i-just-got-the-matrix-a-message-from-2004",
+      "url": "https://pete.news/hellocomputer/i-just-got-the-matrix-a-message-from-2004/",
+      "published_at": "2024-04-21T19:08:50.000+01:00",
+      "word_count": 720,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "matrix",
+        "identity",
+        "confidence"
+      ],
+      "link_count": 10,
+      "image_count": 4,
+      "flesch_reading_ease": 74.1
+    },
+    {
+      "id": "662c144ab84e31000103ec2f",
+      "title": "ADHD medication after 3 months",
+      "slug": "adhd-medication-after-3-months",
+      "url": "https://pete.news/hellocomputer/adhd-medication-after-3-months/",
+      "published_at": "2024-04-28T14:00:10.000+01:00",
+      "word_count": 1560,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "Titration",
+        "ADHD Diagnosis",
+        "adhd",
+        "Medication"
+      ],
+      "link_count": 18,
+      "image_count": 4,
+      "flesch_reading_ease": 72.9
+    },
+    {
+      "id": "663779feb84e31000103ed17",
+      "title": "AuDHD - The battle of Autism and ADHD to be a functional human [223]",
+      "slug": "audhd-the-battle-of-autism-and-adhd-to-be-a-functional-human",
+      "url": "https://pete.news/hellocomputer/audhd-the-battle-of-autism-and-adhd-to-be-a-functional-human/",
+      "published_at": "2024-05-05T14:00:27.000+01:00",
+      "word_count": 806,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "AuDHD",
+        "Autism",
+        "adhd"
+      ],
+      "link_count": 10,
+      "image_count": 5,
+      "flesch_reading_ease": 58.4
+    },
+    {
+      "id": "66410fa0b84e31000103ee2c",
+      "title": "Finding that Eurovision 2023 non-binary joy in 2024",
+      "slug": "finding-that-eurovision-2023-non-binary-joy-in-2024",
+      "url": "https://pete.news/hellocomputer/finding-that-eurovision-2023-non-binary-joy-in-2024/",
+      "published_at": "2024-05-12T20:12:42.000+01:00",
+      "word_count": 1160,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "non-binary",
+        "eurovision"
+      ],
+      "link_count": 12,
+      "image_count": 5,
+      "flesch_reading_ease": 72.2
+    },
+    {
+      "id": "6647b0a0b84e31000103ef35",
+      "title": "Managing money follow-up",
+      "slug": "managing-money-follow-up",
+      "url": "https://pete.news/hellocomputer/managing-money-follow-up/",
+      "published_at": "2024-05-19T14:00:47.000+01:00",
+      "word_count": 580,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Money",
+        "adhd",
+        "Banking"
+      ],
+      "link_count": 14,
+      "image_count": 4,
+      "flesch_reading_ease": 60.9
+    },
+    {
+      "id": "665397985a3cba0001d1eaff",
+      "title": "Dopamine vs Sensory Overload - AuDHD battles",
+      "slug": "dopamine-vs-sensory-overload-audhd-battles",
+      "url": "https://pete.news/hellocomputer/dopamine-vs-sensory-overload-audhd-battles/",
+      "published_at": "2024-05-26T21:18:45.000+01:00",
+      "word_count": 1064,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "dopamine",
+        "Sensory Overload",
+        "Autism",
+        "swimming"
+      ],
+      "link_count": 13,
+      "image_count": 4,
+      "flesch_reading_ease": 65.2
+    },
+    {
+      "id": "6659efdd5a3cba0001d1ec08",
+      "title": "Is it OK to want more dopamine hits?",
+      "slug": "is-it-ok-to-want-more-dopamine-hits",
+      "url": "https://pete.news/hellocomputer/is-it-ok-to-want-more-dopamine-hits/",
+      "published_at": "2024-06-02T14:00:04.000+01:00",
+      "word_count": 1670,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "dopamine"
+      ],
+      "link_count": 15,
+      "image_count": 4,
+      "flesch_reading_ease": 74.7
+    },
+    {
+      "id": "6664acc606cf430001bed0a9",
+      "title": "Becoming an optimist",
+      "slug": "becoming-an-optimist",
+      "url": "https://pete.news/hellocomputer/becoming-an-optimist/",
+      "published_at": "2024-06-09T14:00:10.000+01:00",
+      "word_count": 1101,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "catastrophising",
+        "optimisim",
+        "depression",
+        "overthinking"
+      ],
+      "link_count": 8,
+      "image_count": 3,
+      "flesch_reading_ease": 77.1
+    },
+    {
+      "id": "666c6e333d74a30001019e1c",
+      "title": "Being OK",
+      "slug": "being-ok",
+      "url": "https://pete.news/hellocomputer/being-ok/",
+      "published_at": "2024-06-16T14:00:39.000+01:00",
+      "word_count": 365,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "acceptance",
+        "Year of OK"
+      ],
+      "link_count": 13,
+      "image_count": 3,
+      "flesch_reading_ease": 72.7
+    },
+    {
+      "id": "6677e29cbfd31b00013e0fad",
+      "title": "Naked and OK?",
+      "slug": "naked-and-ok",
+      "url": "https://pete.news/hellocomputer/naked-and-ok/",
+      "published_at": "2024-06-23T14:00:26.000+01:00",
+      "word_count": 1004,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Naked",
+        "Life drawing",
+        "swimming",
+        "Autism",
+        "naturism",
+        "Year of OK"
+      ],
+      "link_count": 8,
+      "image_count": 3,
+      "flesch_reading_ease": 69.7
+    },
+    {
+      "id": "6687da04abeae5000115946b",
+      "title": "Autistic Burnout again",
+      "slug": "autistic-burnout-again",
+      "url": "https://pete.news/hellocomputer/autistic-burnout-again/",
+      "published_at": "2024-07-07T14:00:53.000+01:00",
+      "word_count": 783,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "burnout",
+        "disability"
+      ],
+      "link_count": 7,
+      "image_count": 3,
+      "flesch_reading_ease": 70.3
+    },
+    {
+      "id": "6693c495aafe720001a9080f",
+      "title": "Am I more disabled than I thought I was?",
+      "slug": "am-i-more-disabled-than-i-thought-i-was",
+      "url": "https://pete.news/hellocomputer/am-i-more-disabled-than-i-thought-i-was/",
+      "published_at": "2024-07-14T14:00:19.000+01:00",
+      "word_count": 1008,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "autistic",
+        "disability",
+        "Year of OK"
+      ],
+      "link_count": 8,
+      "image_count": 3,
+      "flesch_reading_ease": 68.3
+    },
+    {
+      "id": "669d000fa139e30001ff57f1",
+      "title": "My first visit to Trans Pride Brighton",
+      "slug": "my-first-visit-to-trans-pride-brighton",
+      "url": "https://pete.news/hellocomputer/my-first-visit-to-trans-pride-brighton/",
+      "published_at": "2024-07-21T14:05:45.000+01:00",
+      "word_count": 713,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "non-binary",
+        "Trans Pride",
+        "trans",
+        "pride",
+        "brighton"
+      ],
+      "link_count": 6,
+      "image_count": 11,
+      "flesch_reading_ease": 72.9
+    },
+    {
+      "id": "66af9f44e984eb00011fe709",
+      "title": "A day out at Liverpool Pride",
+      "slug": "a-day-out-at-liverpool-pride",
+      "url": "https://pete.news/hellocomputer/a-day-out-at-liverpool-pride/",
+      "published_at": "2024-08-04T17:58:10.000+01:00",
+      "word_count": 1214,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "pride",
+        "Liverpool",
+        "body",
+        "non-binary",
+        "Year of OK"
+      ],
+      "link_count": 12,
+      "image_count": 4,
+      "flesch_reading_ease": 69.9
+    },
+    {
+      "id": "66b8f25cca125000019bb890",
+      "title": "Being invisibly non-binary",
+      "slug": "being-invisibly-non-binary",
+      "url": "https://pete.news/hellocomputer/being-invisibly-non-binary/",
+      "published_at": "2024-08-11T19:41:27.000+01:00",
+      "word_count": 844,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "non-binary",
+        "visibility"
+      ],
+      "link_count": 9,
+      "image_count": 3,
+      "flesch_reading_ease": 67.1
+    },
+    {
+      "id": "66c1c4c99fc3280001f7da76",
+      "title": "Taking the case off my phone",
+      "slug": "taking-the-case-off-my-phone",
+      "url": "https://pete.news/hellocomputer/taking-the-case-off-my-phone/",
+      "published_at": "2024-08-18T14:00:06.000+01:00",
+      "word_count": 834,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "overthinking",
+        "anxiety"
+      ],
+      "link_count": 15,
+      "image_count": 3,
+      "flesch_reading_ease": 75.2
+    },
+    {
+      "id": "66cb7fd6701c9f0001c1eca8",
+      "title": "Avoiding being overwhelmed by travel",
+      "slug": "avoiding-being-overwhelmed-by-travel",
+      "url": "https://pete.news/hellocomputer/avoiding-being-overwhelmed-by-travel/",
+      "published_at": "2024-08-25T20:06:49.000+01:00",
+      "word_count": 593,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "travel",
+        "overload"
+      ],
+      "link_count": 17,
+      "image_count": 3,
+      "flesch_reading_ease": 69.0
+    },
+    {
+      "id": "66d48459f99c9a000169f94e",
+      "title": "Pause",
+      "slug": "pause",
+      "url": "https://pete.news/hellocomputer/pause/",
+      "published_at": "2024-09-01T16:17:52.000+01:00",
+      "word_count": 183,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer"
+      ],
+      "link_count": 4,
+      "image_count": 3,
+      "flesch_reading_ease": 58.1
+    },
+    {
+      "id": "670bf7b89bc9a40001732e7c",
+      "title": "A non-binary person goes to Paris",
+      "slug": "a-non-binary-person-goes-to-paris",
+      "url": "https://pete.news/hellocomputer/a-non-binary-person-goes-to-paris/",
+      "published_at": "2024-10-13T19:03:22.000+01:00",
+      "word_count": 1460,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "non-binary",
+        "Paris",
+        "travel"
+      ],
+      "link_count": 11,
+      "image_count": 4,
+      "flesch_reading_ease": 72.3
+    },
+    {
+      "id": "671561c57bd9ea0001770a2a",
+      "title": "Why is sci-fi fashion so binary?",
+      "slug": "why-is-sci-fi-fashion-so-binary",
+      "url": "https://pete.news/hellocomputer/why-is-sci-fi-fashion-so-binary/",
+      "published_at": "2024-10-20T21:33:26.000+01:00",
+      "word_count": 821,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Fashion",
+        "non-binary",
+        "identity",
+        "skirts"
+      ],
+      "link_count": 10,
+      "image_count": 3,
+      "flesch_reading_ease": 65.1
+    },
+    {
+      "id": "671a4f434969380001d568f1",
+      "title": "An autistic person travels",
+      "slug": "an-autistic-person-travels",
+      "url": "https://pete.news/hellocomputer/an-autistic-person-travels/",
+      "published_at": "2024-10-27T15:08:02.000+00:00",
+      "word_count": 1291,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "travel",
+        "Autism"
+      ],
+      "link_count": 14,
+      "image_count": 3,
+      "flesch_reading_ease": 70.9
+    },
+    {
+      "id": "6724b29ebcdf130001b92fa4",
+      "title": "A queer person travels",
+      "slug": "a-queer-person-travels",
+      "url": "https://pete.news/hellocomputer/a-queer-person-travels/",
+      "published_at": "2024-11-03T20:49:14.000+00:00",
+      "word_count": 1260,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "travel",
+        "LGBTQ+",
+        "queer"
+      ],
+      "link_count": 14,
+      "image_count": 4,
+      "flesch_reading_ease": 76.3
+    },
+    {
+      "id": "6730b541e47cae00018c11cf",
+      "title": "Hopeless but not alone",
+      "slug": "hopeless-but-not-alone",
+      "url": "https://pete.news/hellocomputer/hopeless-but-not-alone/",
+      "published_at": "2024-11-10T16:12:18.000+00:00",
+      "word_count": 558,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "LGBTQ+"
+      ],
+      "link_count": 12,
+      "image_count": 1,
+      "flesch_reading_ease": 71.3
+    },
+    {
+      "id": "6730dcc7e47cae00018c12f2",
+      "title": "5 years of Hello Computer",
+      "slug": "5-years-of-hello-computer",
+      "url": "https://pete.news/hellocomputer/5-years-of-hello-computer/",
+      "published_at": "2024-11-17T14:00:30.000+00:00",
+      "word_count": 1667,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "non-binary",
+        "Autism"
+      ],
+      "link_count": 29,
+      "image_count": 1,
+      "flesch_reading_ease": 68.6
+    },
+    {
+      "id": "6742070a038b260001d1a3b0",
+      "title": "Skirts are back",
+      "slug": "skirts-are-back",
+      "url": "https://pete.news/hellocomputer/skirts-are-back/",
+      "published_at": "2024-11-24T17:58:01.000+00:00",
+      "word_count": 660,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "skirts",
+        "non-binary"
+      ],
+      "link_count": 12,
+      "image_count": 2,
+      "flesch_reading_ease": 72.5
+    },
+    {
+      "id": "674b45381f9433000129e9a2",
+      "title": "The most OK time of the year",
+      "slug": "the-most-ok-time-of-the-year",
+      "url": "https://pete.news/hellocomputer/the-most-ok-time-of-the-year/",
+      "published_at": "2024-12-01T19:05:02.000+00:00",
+      "word_count": 870,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "christmas",
+        "autistic"
+      ],
+      "link_count": 16,
+      "image_count": 1,
+      "flesch_reading_ease": 60.8
+    },
+    {
+      "id": "6755ebaf03adeb00018842d3",
+      "title": "Is Cold Water Dipping like BDSM?",
+      "slug": "is-cold-water-dipping-like-bdsm",
+      "url": "https://pete.news/hellocomputer/is-cold-water-dipping-like-bdsm/",
+      "published_at": "2024-12-08T19:04:55.000+00:00",
+      "word_count": 1304,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "BDSM",
+        "swimming",
+        "mental health",
+        "anxiety"
+      ],
+      "link_count": 11,
+      "image_count": 2,
+      "flesch_reading_ease": 64.9
+    },
+    {
+      "id": "6765550658b11d0001c87911",
+      "title": "Yearly Review 2024",
+      "slug": "yearly-review-2024",
+      "url": "https://pete.news/hellocomputer/yearly-review-2024/",
+      "published_at": "2024-12-22T22:07:06.000+00:00",
+      "word_count": 1684,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "Year of OK",
+        "yearly review",
+        "yearly theme"
+      ],
+      "link_count": 26,
+      "image_count": 22,
+      "flesch_reading_ease": 76.5
+    },
+    {
+      "id": "678d489458b11d0001c87c05",
+      "title": "Hello 2025",
+      "slug": "hello-2025",
+      "url": "https://pete.news/hellocomputer/hello-2025/",
+      "published_at": "2025-01-21T14:00:14.000+00:00",
+      "word_count": 326,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "yearly theme"
+      ],
+      "link_count": 8,
+      "image_count": 1,
+      "flesch_reading_ease": 78.6
+    },
+    {
+      "id": "679624ee8dbef7000115daf6",
+      "title": "Has 5 years of cold water dipping liberated me from my fears?",
+      "slug": "has-5-years-of-cold-water-dipping-liberated-me-from-my-fears",
+      "url": "https://pete.news/hellocomputer/has-5-years-of-cold-water-dipping-liberated-me-from-my-fears/",
+      "published_at": "2025-01-26T15:20:51.000+00:00",
+      "word_count": 1232,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "swimming",
+        "wild swimming",
+        "cold water dipping",
+        "anxiety",
+        "fear"
+      ],
+      "link_count": 14,
+      "image_count": 3,
+      "flesch_reading_ease": 74.7
+    },
+    {
+      "id": "67a728cdb64e170001945075",
+      "title": "What 5 years of cold water swimming has done for me",
+      "slug": "what-5-years-of-cold-water-swimming-has-done-for-me",
+      "url": "https://pete.news/hellocomputer/what-5-years-of-cold-water-swimming-has-done-for-me/",
+      "published_at": "2025-02-09T16:00:12.000+00:00",
+      "word_count": 1969,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "swimming",
+        "wild swimming",
+        "anxiety",
+        "depression",
+        "entropy",
+        "cold water dipping",
+        "Naked",
+        "fear"
+      ],
+      "link_count": 19,
+      "image_count": 3,
+      "flesch_reading_ease": 69.9
+    },
+    {
+      "id": "67ae12f0d805db0001fa1e71",
+      "title": "ADHD medication after one year",
+      "slug": "adhd-medication-after-one-year",
+      "url": "https://pete.news/hellocomputer/adhd-medication-after-one-year/",
+      "published_at": "2025-02-15T14:00:57.000+00:00",
+      "word_count": 1483,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "Medication",
+        "ADHD Diagnosis"
+      ],
+      "link_count": 14,
+      "image_count": 1,
+      "flesch_reading_ease": 72.4
+    },
+    {
+      "id": "67bb6e5efab58e000118fe36",
+      "title": "A nice morning",
+      "slug": "a-nice-morning",
+      "url": "https://pete.news/hellocomputer/a-nice-morning/",
+      "published_at": "2025-02-23T20:55:04.000+00:00",
+      "word_count": 1329,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Audio Post",
+        "art"
+      ],
+      "link_count": 7,
+      "image_count": 2,
+      "flesch_reading_ease": 77.5
+    },
+    {
+      "id": "67c1d8846dfd250001945649",
+      "title": "One year of sobriety",
+      "slug": "one-year-of-sobriety",
+      "url": "https://pete.news/hellocomputer/one-year-of-sobriety/",
+      "published_at": "2025-03-02T17:26:59.000+00:00",
+      "word_count": 830,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "Sobriety"
+      ],
+      "link_count": 7,
+      "image_count": 1,
+      "flesch_reading_ease": 66.2
+    },
+    {
+      "id": "67cb513dbc2bff00010376f4",
+      "title": "Finally learning how to relax",
+      "slug": "finally-learning-how-to-relax",
+      "url": "https://pete.news/hellocomputer/finally-learning-how-to-relax/",
+      "published_at": "2025-03-09T16:36:57.000+00:00",
+      "word_count": 704,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "art therapy",
+        "depression",
+        "Life drawing"
+      ],
+      "link_count": 7,
+      "image_count": 1,
+      "flesch_reading_ease": 68.0
+    },
+    {
+      "id": "67d013ecbc2bff00010377ea",
+      "title": "My one year anniversary of Long Covid",
+      "slug": "my-one-year-anniversary-of-long-covid",
+      "url": "https://pete.news/hellocomputer/my-one-year-anniversary-of-long-covid/",
+      "published_at": "2025-03-16T17:44:30.000+00:00",
+      "word_count": 601,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Covid",
+        "Long Covid"
+      ],
+      "link_count": 7,
+      "image_count": 1,
+      "flesch_reading_ease": 71.8
+    },
+    {
+      "id": "67e857eb4feebb0001120dd1",
+      "title": "Am I my Innie or Outie?",
+      "slug": "am-i-my-innie-or-outie",
+      "url": "https://pete.news/hellocomputer/am-i-my-innie-or-outie/",
+      "published_at": "2025-03-30T14:00:11.000+01:00",
+      "word_count": 1041,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "social anxiety"
+      ],
+      "link_count": 9,
+      "image_count": 1,
+      "flesch_reading_ease": 66.1
+    },
+    {
+      "id": "67f25f189acaea0001e741e0",
+      "title": "Pacing not pushing",
+      "slug": "pacing-not-pushing",
+      "url": "https://pete.news/hellocomputer/pacing-not-pushing/",
+      "published_at": "2025-04-06T17:28:06.000+01:00",
+      "word_count": 950,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "ME/CFS",
+        "Long Covid",
+        "Pacing",
+        "Gear",
+        "Garmin"
+      ],
+      "link_count": 13,
+      "image_count": 2,
+      "flesch_reading_ease": 70.6
+    },
+    {
+      "id": "67fba67a6a8d76000143149d",
+      "title": "What am I enjoying and looking forward to?",
+      "slug": "what-am-i-enjoying-and-looking-forward-to",
+      "url": "https://pete.news/hellocomputer/what-am-i-enjoying-and-looking-forward-to/",
+      "published_at": "2025-04-13T15:27:52.000+01:00",
+      "word_count": 1359,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Gratitude"
+      ],
+      "link_count": 13,
+      "image_count": 1,
+      "flesch_reading_ease": 69.6
+    },
+    {
+      "id": "67ff814af539b800014adff2",
+      "title": "Trans women are women. Now what?",
+      "slug": "trans-women-are-women-now-what",
+      "url": "https://pete.news/hellocomputer/trans-women-are-women-now-what/",
+      "published_at": "2025-04-20T14:00:01.000+01:00",
+      "word_count": 1443,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "trans",
+        "LGBTQ+"
+      ],
+      "link_count": 28,
+      "image_count": 4,
+      "flesch_reading_ease": 68.8
+    },
+    {
+      "id": "680e41e8dfeb8b0001f02895",
+      "title": "Learning to pace myself",
+      "slug": "learning-to-pace-myself",
+      "url": "https://pete.news/hellocomputer/learning-to-pace-myself/",
+      "published_at": "2025-04-27T17:47:01.000+01:00",
+      "word_count": 687,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "ME/CFS",
+        "Pacing"
+      ],
+      "link_count": 7,
+      "image_count": 1,
+      "flesch_reading_ease": 65.0
+    },
+    {
+      "id": "6815e6a64d16710001a54362",
+      "title": "Nature vs nurturing my pull to refresh finger",
+      "slug": "nature-vs-nurturing-my-pull-to-refresh-finger",
+      "url": "https://pete.news/hellocomputer/nature-vs-nurturing-my-pull-to-refresh-finger/",
+      "published_at": "2025-05-04T19:05:19.000+01:00",
+      "word_count": 859,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "Distractions"
+      ],
+      "link_count": 7,
+      "image_count": 1,
+      "flesch_reading_ease": 70.0
+    },
+    {
+      "id": "6829f303a1d70b0001699f6e",
+      "title": "Why don’t I miss things - Part 2",
+      "slug": "why-dont-i-miss-things-part-2",
+      "url": "https://pete.news/hellocomputer/why-dont-i-miss-things-part-2/",
+      "published_at": "2025-05-18T19:16:02.000+01:00",
+      "word_count": 1150,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "object permanance"
+      ],
+      "link_count": 12,
+      "image_count": 1,
+      "flesch_reading_ease": 64.2
+    },
+    {
+      "id": "6831aaadbceec3000140475e",
+      "title": "Could I stop wearing my Apple Watch?",
+      "slug": "could-i-stop-wearing-my-apple-watch",
+      "url": "https://pete.news/hellocomputer/could-i-stop-wearing-my-apple-watch/",
+      "published_at": "2025-05-25T17:25:32.000+01:00",
+      "word_count": 860,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "Distractions",
+        "apple",
+        "Fitness Tracking"
+      ],
+      "link_count": 7,
+      "image_count": 1,
+      "flesch_reading_ease": 68.8
+    },
+    {
+      "id": "683b2c219536ca0001966bf6",
+      "title": "Apple Watch and ADHD",
+      "slug": "apple-watch-and-adhd",
+      "url": "https://pete.news/hellocomputer/apple-watch-and-adhd/",
+      "published_at": "2025-06-01T14:00:57.000+01:00",
+      "word_count": 1294,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "Apple Watch",
+        "Autism"
+      ],
+      "link_count": 19,
+      "image_count": 1,
+      "flesch_reading_ease": 64.3
+    },
+    {
+      "id": "68445030ec16680001e6f0ff",
+      "title": "The queer stylings of Doctor Who",
+      "slug": "the-queer-stylings-of-doctor-who",
+      "url": "https://pete.news/hellocomputer/the-queer-stylings-of-doctor-who/",
+      "published_at": "2025-06-29T15:01:47.000+01:00",
+      "word_count": 917,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "skirts",
+        "Doctor Who",
+        "non-binary",
+        "Fashion"
+      ],
+      "link_count": 8,
+      "image_count": 1,
+      "flesch_reading_ease": 66.1
+    },
+    {
+      "id": "6867dd0c27b6be0001575763",
+      "title": "Being bold, brave and courageous - Part 2",
+      "slug": "being-bold-brave-and-courageous-part-2",
+      "url": "https://pete.news/hellocomputer/being-bold-brave-and-courageous-part-2/",
+      "published_at": "2025-07-06T20:40:50.000+01:00",
+      "word_count": 1454,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "skinny dipping",
+        "naturism",
+        "Naked",
+        "Wales",
+        "Solstice"
+      ],
+      "link_count": 12,
+      "image_count": 4,
+      "flesch_reading_ease": 72.5
+    },
+    {
+      "id": "6873d849225a470001ded5eb",
+      "title": "Anxiety and nakedness on the beach",
+      "slug": "anxiety-and-nakedness-on-the-beach",
+      "url": "https://pete.news/hellocomputer/anxiety-and-nakedness-on-the-beach/",
+      "published_at": "2025-07-13T20:00:47.000+01:00",
+      "word_count": 1377,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "naturism",
+        "anxiety",
+        "social anxiety",
+        "Naked"
+      ],
+      "link_count": 11,
+      "image_count": 3,
+      "flesch_reading_ease": 69.8
+    },
+    {
+      "id": "687bfe2208ba8c0001e9fd23",
+      "title": "I am deaf",
+      "slug": "i-am-deaf",
+      "url": "https://pete.news/hellocomputer/i-am-deaf/",
+      "published_at": "2025-07-20T14:00:34.000+01:00",
+      "word_count": 1290,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Deaf",
+        "Hearing Aids",
+        "Autism"
+      ],
+      "link_count": 9,
+      "image_count": 4,
+      "flesch_reading_ease": 65.2
+    },
+    {
+      "id": "688cc18d1c84c10001f2fe3b",
+      "title": "Game of Life - am I playing it right?",
+      "slug": "game-of-life-am-i-playing-it-right",
+      "url": "https://pete.news/hellocomputer/game-of-life-am-i-playing-it-right/",
+      "published_at": "2025-08-03T22:33:23.000+01:00",
+      "word_count": 1090,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "Buddhism"
+      ],
+      "link_count": 10,
+      "image_count": 2,
+      "flesch_reading_ease": 73.7
+    },
+    {
+      "id": "68864b354675510001b2b3e5",
+      "title": "Liverpool Pride 2025",
+      "slug": "liverpool-pride-2025",
+      "url": "https://pete.news/hellocomputer/liverpool-pride-2025/",
+      "published_at": "2025-08-10T16:36:47.000+01:00",
+      "word_count": 425,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "LGBTQ+",
+        "pride"
+      ],
+      "link_count": 12,
+      "image_count": 4,
+      "flesch_reading_ease": 69.9
+    },
+    {
+      "id": "689f7710587589000180dd7b",
+      "title": "Wirral Pride",
+      "slug": "wirral-pride",
+      "url": "https://pete.news/hellocomputer/wirral-pride/",
+      "published_at": "2025-08-17T19:47:32.000+01:00",
+      "word_count": 389,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "pride",
+        "LGBTQ+"
+      ],
+      "link_count": 8,
+      "image_count": 4,
+      "flesch_reading_ease": 67.6
+    },
+    {
+      "id": "68a9fe3baa0f750001e083d7",
+      "title": "Using ChatGPT as an autistic ADHD (AuDHD) person",
+      "slug": "using-chatgpt-as-an-autistic-adhd-audhd-person",
+      "url": "https://pete.news/hellocomputer/using-chatgpt-as-an-autistic-adhd-audhd-person/",
+      "published_at": "2025-08-24T20:54:46.000+01:00",
+      "word_count": 830,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "adhd",
+        "autistic",
+        "ChatGPT"
+      ],
+      "link_count": 11,
+      "image_count": 1,
+      "flesch_reading_ease": 56.8
+    },
+    {
+      "id": "68bc5879a574bd00014464c3",
+      "title": "iPhone Live Captions Reviewed: Does It Work in Noisy Places?",
+      "slug": "iphone-live-captions-reviewed-does-it-work-in-noisy-places",
+      "url": "https://pete.news/hellocomputer/iphone-live-captions-reviewed-does-it-work-in-noisy-places/",
+      "published_at": "2025-09-07T17:11:21.000+01:00",
+      "word_count": 873,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "accessibility",
+        "Deaf",
+        "ios"
+      ],
+      "link_count": 9,
+      "image_count": 1,
+      "flesch_reading_ease": 68.3
+    },
+    {
+      "id": "68c55b3dc9b9e90001df98c6",
+      "title": "Bodies of Water: Art, Environment, and Neurodivergence",
+      "slug": "bodies-of-water-art-environment-and-neurodivergence",
+      "url": "https://pete.news/hellocomputer/bodies-of-water-art-environment-and-neurodivergence/",
+      "published_at": "2025-09-14T15:51:04.000+01:00",
+      "word_count": 895,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Neuroqueer",
+        "neurodiversity",
+        "swimming"
+      ],
+      "link_count": 11,
+      "image_count": 9,
+      "flesch_reading_ease": 59.4
+    },
+    {
+      "id": "68cd7700c9b9e90001df9970",
+      "title": "Meta Display Glasses for the Deaf",
+      "slug": "meta-display-glasses-for-the-deaf",
+      "url": "https://pete.news/hellocomputer/meta-display-glasses-for-the-deaf/",
+      "published_at": "2025-09-21T14:00:01.000+01:00",
+      "word_count": 748,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "accessibility",
+        "Deaf"
+      ],
+      "link_count": 10,
+      "image_count": 2,
+      "flesch_reading_ease": 61.8
+    },
+    {
+      "id": "68d83dfb59c0da00018c9fb1",
+      "title": "Dipping in my birthday suit",
+      "slug": "dipping-in-my-birthday-suit",
+      "url": "https://pete.news/hellocomputer/dipping-in-my-birthday-suit/",
+      "published_at": "2025-09-28T14:00:15.000+01:00",
+      "word_count": 716,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "skinny dipping",
+        "anxiety",
+        "Naked"
+      ],
+      "link_count": 8,
+      "image_count": 1,
+      "flesch_reading_ease": 58.0
+    },
+    {
+      "id": "68de75b0f8b4af00016d86b6",
+      "title": "Doing the North East Skinny Dip",
+      "slug": "doing-the-north-east-skinny-dip",
+      "url": "https://pete.news/hellocomputer/doing-the-north-east-skinny-dip/",
+      "published_at": "2025-10-12T20:17:01.000+01:00",
+      "word_count": 2989,
+      "reading_time_minutes": 12,
+      "tags": [
+        "HelloComputer",
+        "skinny dipping",
+        "NESD",
+        "Naked"
+      ],
+      "link_count": 14,
+      "image_count": 8,
+      "flesch_reading_ease": 76.5
+    },
+    {
+      "id": "68f1629ce96f320001f0d211",
+      "title": "Alan Turing - Man and AI",
+      "slug": "alan-turing-man-and-ai",
+      "url": "https://pete.news/hellocomputer/alan-turing-man-and-ai/",
+      "published_at": "2025-10-26T16:30:15.000+00:00",
+      "word_count": 823,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "LGBTQ+"
+      ],
+      "link_count": 10,
+      "image_count": 2,
+      "flesch_reading_ease": 59.5
+    },
+    {
+      "id": "6910a52be4c5cb0001287c84",
+      "title": "ME/CFS Update",
+      "slug": "me-cfs-update",
+      "url": "https://pete.news/hellocomputer/me-cfs-update/",
+      "published_at": "2025-11-09T15:41:39.000+00:00",
+      "word_count": 1496,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "ME/CFS"
+      ],
+      "link_count": 11,
+      "image_count": 2,
+      "flesch_reading_ease": 73.2
+    },
+    {
+      "id": "6946e9f96fde140001691ea8",
+      "title": "2025 done",
+      "slug": "2025-done",
+      "url": "https://pete.news/hellocomputer/2025-done/",
+      "published_at": "2025-12-21T14:00:14.000+00:00",
+      "word_count": 411,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "yearly review"
+      ],
+      "link_count": 18,
+      "image_count": 5,
+      "flesch_reading_ease": 69.0
+    },
+    {
+      "id": "69615bf56fde140001691fae",
+      "title": "2026 Yearly Theme",
+      "slug": "2026-yearly-theme",
+      "url": "https://pete.news/hellocomputer/2026-yearly-theme/",
+      "published_at": "2026-01-11T18:50:23.000+00:00",
+      "word_count": 1140,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "hellocomputer-podcast",
+        "yearly theme",
+        "podcast"
+      ],
+      "link_count": 17,
+      "image_count": 3,
+      "flesch_reading_ease": 75.2
+    },
+    {
+      "id": "696ced760174070001547f0f",
+      "title": "Great Scott! I've Been Erased!",
+      "slug": "great-scott-ive-been-erased",
+      "url": "https://pete.news/hellocomputer/great-scott-ive-been-erased/",
+      "published_at": "2026-01-18T14:56:40.000+00:00",
+      "word_count": 1007,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "swimming",
+        "thong",
+        "body positivity",
+        "acceptance"
+      ],
+      "link_count": 13,
+      "image_count": 2,
+      "flesch_reading_ease": 68.7
+    },
+    {
+      "id": "6973ce06c08e700001b410aa",
+      "title": "2 years of taking ADHD medication",
+      "slug": "2-years-of-taking-adhd-medication",
+      "url": "https://pete.news/hellocomputer/2-years-of-taking-adhd-medication/",
+      "published_at": "2026-01-25T14:11:33.000+00:00",
+      "word_count": 1592,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "podcast",
+        "ADHD Diagnosis",
+        "adhd",
+        "Medication",
+        "ME/CFS",
+        "hellocomputer-podcast"
+      ],
+      "link_count": 9,
+      "image_count": 2,
+      "flesch_reading_ease": 68.8
+    },
+    {
+      "id": "697ce8abb943df00013ee4b5",
+      "title": "Getting my first walking stick",
+      "slug": "getting-my-first-walking-stick",
+      "url": "https://pete.news/hellocomputer/getting-my-first-walking-stick/",
+      "published_at": "2026-02-01T14:00:22.000+00:00",
+      "word_count": 1483,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "mobility aids",
+        "ME/CFS",
+        "acceptance",
+        "Cane"
+      ],
+      "link_count": 13,
+      "image_count": 2,
+      "flesch_reading_ease": 75.4
+    },
+    {
+      "id": "69889afbb943df00013ee567",
+      "title": "Can my walking stick be my hidden disabilities stick?",
+      "slug": "can-my-walking-stick-be-my-hidden-disabilities-stick",
+      "url": "https://pete.news/hellocomputer/can-my-walking-stick-be-my-hidden-disabilities-stick/",
+      "published_at": "2026-02-08T15:25:30.000+00:00",
+      "word_count": 1142,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Cane",
+        "hidden disability",
+        "Autism"
+      ],
+      "link_count": 10,
+      "image_count": 2,
+      "flesch_reading_ease": 68.2
+    },
+    {
+      "id": "6990935ff8814c00010c0203",
+      "title": "A Klingon in a skirt",
+      "slug": "a-klingon-in-a-skirt",
+      "url": "https://pete.news/hellocomputer/a-klingon-in-a-skirt/",
+      "published_at": "2026-02-15T18:44:37.000+00:00",
+      "word_count": 830,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Star Trek",
+        "Fashion",
+        "non-binary",
+        "skirts"
+      ],
+      "link_count": 11,
+      "image_count": 4,
+      "flesch_reading_ease": 64.5
+    },
+    {
+      "id": "6998da2ca74d370001532a2f",
+      "title": "3 months with the Visible wrist strap",
+      "slug": "3-months-with-the-visible-wrist-strap",
+      "url": "https://pete.news/hellocomputer/3-months-with-the-visible-wrist-strap/",
+      "published_at": "2026-02-22T19:23:18.000+00:00",
+      "word_count": 1681,
+      "reading_time_minutes": 7,
+      "tags": [
+        "HelloComputer",
+        "visible",
+        "wearable",
+        "ME/CFS"
+      ],
+      "link_count": 15,
+      "image_count": 4,
+      "flesch_reading_ease": 69.0
+    },
+    {
+      "id": "69ac42b4f7f3f700016036d8",
+      "title": "Will I ever be ready to live?",
+      "slug": "will-i-ever-be-ready-to-live",
+      "url": "https://pete.news/hellocomputer/will-i-ever-be-ready-to-live/",
+      "published_at": "2026-03-08T14:00:00.000+00:00",
+      "word_count": 1452,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "anxiety",
+        "overthinking",
+        "perfectionism"
+      ],
+      "link_count": 12,
+      "image_count": 2,
+      "flesch_reading_ease": 71.3
+    },
+    {
+      "id": "69b6d8b19763b30001d6629d",
+      "title": "Winter",
+      "slug": "winter",
+      "url": "https://pete.news/hellocomputer/winter/",
+      "published_at": "2026-03-15T17:29:45.000+00:00",
+      "word_count": 245,
+      "reading_time_minutes": 2,
+      "tags": [
+        "HelloComputer",
+        "photography",
+        "photo-essay",
+        "winter",
+        "swimming",
+        "cold water dipping"
+      ],
+      "link_count": 7,
+      "image_count": 13,
+      "flesch_reading_ease": 55.2
+    },
+    {
+      "id": "69d92ae0eb8b090001490635",
+      "title": "Space! Let's go",
+      "slug": "space-lets-go",
+      "url": "https://pete.news/hellocomputer/space-lets-go/",
+      "published_at": "2026-04-12T14:00:22.000+01:00",
+      "word_count": 1111,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Space"
+      ],
+      "link_count": 14,
+      "image_count": 2,
+      "flesch_reading_ease": 68.0
+    },
+    {
+      "id": "69d8f858eb8b09000149062d",
+      "title": "Skirt or camera?",
+      "slug": "skirt-or-camera",
+      "url": "https://pete.news/hellocomputer/skirt-or-camera/",
+      "published_at": "2026-04-19T14:00:00.000+01:00",
+      "word_count": 1184,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "skirts",
+        "anxiety",
+        "non-binary"
+      ],
+      "link_count": 13,
+      "image_count": 2,
+      "flesch_reading_ease": 71.0
+    },
+    {
+      "id": "69ed3ceddfcc840001ccbc7c",
+      "title": "For Pete's sake",
+      "slug": "for-petes-sake",
+      "url": "https://pete.news/hellocomputer/for-petes-sake/",
+      "published_at": "2026-04-26T17:15:59.000+01:00",
+      "word_count": 883,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "Films"
+      ],
+      "link_count": 10,
+      "image_count": 3,
+      "flesch_reading_ease": 60.6
+    },
+    {
+      "id": "69f4c1bbb83a6a000175fb6a",
+      "title": "Safe Mode",
+      "slug": "safe-mode",
+      "url": "https://pete.news/hellocomputer/safe-mode/",
+      "published_at": "2026-05-03T14:00:16.000+01:00",
+      "word_count": 1058,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "adhd",
+        "nature"
+      ],
+      "link_count": 8,
+      "image_count": 2,
+      "flesch_reading_ease": 71.4
+    },
+    {
+      "id": "69fdf023f4a7760001821791",
+      "title": "Wrong Camera, Good Photos",
+      "slug": "wrong-camera-good-photos",
+      "url": "https://pete.news/hellocomputer/wrong-camera-good-photos/",
+      "published_at": "2026-05-10T18:45:58.000+01:00",
+      "word_count": 1224,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "anxiety",
+        "Autism"
+      ],
+      "link_count": 7,
+      "image_count": 2,
+      "flesch_reading_ease": 68.5
+    },
+    {
+      "id": "6a034ac2f4a7760001821825",
+      "title": "Eurodivision",
+      "slug": "euro-division",
+      "url": "https://pete.news/hellocomputer/euro-division/",
+      "published_at": "2026-05-15T16:36:07.000+01:00",
+      "word_count": 260,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "eurovision"
+      ],
+      "link_count": 8,
+      "image_count": 16,
+      "flesch_reading_ease": 60.1
+    },
+    {
+      "id": "6a2d6accadd91e0001e3e4cf",
+      "title": "I Tip Toe, But Should I?",
+      "slug": "i-tip-toe-but-should-i",
+      "url": "https://pete.news/hellocomputer/i-tip-toe-but-should-i/",
+      "published_at": "2026-06-28T14:00:45.000+01:00",
+      "word_count": 1274,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Culture",
+        "LGBTQ+",
+        "Trans Rights"
+      ],
+      "link_count": 13,
+      "image_count": 2,
+      "flesch_reading_ease": 76.1
+    }
+  ]
+}

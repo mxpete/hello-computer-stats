@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hello Computer — Archive Pulse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --dev-black: #171310;
+    --dev-charcoal: #211c18;
+    --dev-panel: #1c1815;
+    --safelight: #b8402a;
+    --safelight-dim: #7a2c1e;
+    --paper: #ece7dc;
+    --silver: #8c8578;
+    --line: #35302a;
+    --line-bright: #4a4038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--dev-black); color:var(--paper);
+    font-family:'Fraunces', Georgia, serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'IBM Plex Mono', monospace;}
+  .wrap{max-width:1080px; margin:0 auto; padding:64px 24px 120px;}
+
+  /* header */
+  header{margin-bottom:56px; border-bottom:1px solid var(--line); padding-bottom:40px;}
+  .frame-counter{
+    font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--safelight); margin-bottom:18px;
+  }
+  h1{font-size:clamp(2rem, 5vw, 3.2rem); font-weight:600; margin:0 0 14px; letter-spacing:-.01em; line-height:1.05;}
+  .lede{color:var(--silver); font-size:1.05em; max-width:600px; line-height:1.6;}
+
+  /* headline stats */
+  .stat-strip{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(140px,1fr));
+    gap:1px; background:var(--line); border:1px solid var(--line); margin-top:40px;
+  }
+  .stat-cell{background:var(--dev-panel); padding:22px 20px;}
+  .stat-cell .num{font-size:2.1em; font-weight:500; color:var(--paper); line-height:1;}
+  .stat-cell .label{font-family:'IBM Plex Mono',monospace; font-size:10.5px; text-transform:uppercase;
+    letter-spacing:.1em; color:var(--silver); margin-top:8px;}
+
+  section{margin-top:64px;}
+  .section-head{display:flex; align-items:baseline; justify-content:space-between; margin-bottom:24px;
+    border-bottom:1px solid var(--line); padding-bottom:12px;}
+  .section-head h2{font-size:1.3em; font-weight:500; margin:0;}
+  .section-head .tag{font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--safelight);
+    text-transform:uppercase; letter-spacing:.12em;}
+
+  /* contact sheet grid */
+  .contact-sheet{
+    display:grid; grid-template-columns:repeat(auto-fill, minmax(64px,1fr));
+    gap:3px; background:var(--dev-black); position:relative;
+  }
+  .frame{
+    aspect-ratio:1; background:var(--dev-panel); border:1px solid var(--line);
+    display:flex; flex-direction:column; justify-content:flex-end; padding:5px;
+    position:relative; cursor:default; transition:background .15s, border-color .15s;
+  }
+  .frame:hover{background:var(--line-bright); border-color:var(--safelight); z-index:2;}
+  .frame .wc{font-family:'IBM Plex Mono',monospace; font-size:9px; color:var(--silver);}
+  .frame:hover .wc{color:var(--paper);}
+  .frame::before{
+    content:''; position:absolute; top:3px; left:3px; right:3px; height:2px;
+    background:var(--line-bright);
+  }
+  .frame.long::before{background:var(--safelight-dim);}
+  .frame .tooltip{
+    display:none; position:absolute; bottom:calc(100% + 6px); left:50%; transform:translateX(-50%);
+    background:var(--dev-black); border:1px solid var(--safelight); padding:8px 10px;
+    font-family:'IBM Plex Mono',monospace; font-size:10.5px; white-space:nowrap; z-index:5;
+    color:var(--paper);
+  }
+  .frame:hover .tooltip{display:block;}
+
+  /* year rows */
+  .year-row{margin-bottom:28px;}
+  .year-label{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--silver);
+    letter-spacing:.1em; margin-bottom:8px;}
+  .year-label b{color:var(--paper);}
+
+  /* tag list */
+  .tag-bars{display:flex; flex-direction:column; gap:10px;}
+  .tag-bar-row{display:grid; grid-template-columns:140px 1fr 40px; align-items:center; gap:14px;}
+  .tag-bar-row .tname{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--paper);}
+  .tag-bar-track{height:8px; background:var(--dev-panel); border:1px solid var(--line);}
+  .tag-bar-fill{height:100%; background:var(--safelight);}
+  .tag-bar-row .tcount{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--silver); text-align:right;}
+
+  /* word count distribution */
+  .dist-bars{display:flex; align-items:flex-end; gap:2px; height:120px;}
+  .dist-bar{flex:1; background:var(--safelight-dim); min-width:2px;}
+  .dist-bar:hover{background:var(--safelight);}
+  .dist-labels{display:flex; justify-content:space-between; margin-top:8px; font-family:'IBM Plex Mono',monospace;
+    font-size:10px; color:var(--silver);}
+
+  .loading, .error{font-family:'IBM Plex Mono',monospace; color:var(--silver); font-size:13px; padding:40px 0;}
+  .error{color:var(--safelight);}
+
+  footer{margin-top:80px; padding-top:24px; border-top:1px solid var(--line);
+    font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--silver); letter-spacing:.04em;}
+
+  @media (prefers-reduced-motion: reduce){ * { transition:none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="frame-counter">HELLO COMPUTER — CONTACT SHEET</div>
+    <h1>Six years, developed.</h1>
+    <p class="lede">Every issue of Hello Computer, laid out like a contact sheet. Word counts, themes, and the rhythm of showing up nearly every week since 2019.</p>
+  </header>
+
+  <div id="app">
+    <div class="loading">Loading negatives…</div>
+  </div>
+
+  <footer id="footer" style="display:none"></footer>
+</div>
+
+<script>
+async function loadStats() {
+  const app = document.getElementById('app');
+  const footer = document.getElementById('footer');
+  let data;
+  try {
+    const res = await fetch('./stats.json');
+    if (!res.ok) throw new Error('stats.json not found at ' + res.url);
+    data = await res.json();
+  } catch (err) {
+    app.innerHTML = '<div class="error">Couldn\'t load stats.json (' + err.message + '). ' +
+      'Make sure it sits alongside this file in the docs/ folder, or run the fetch script first.</div>';
+    return;
+  }
+
+  const agg = data.aggregates;
+  const issues = data.issues.slice().sort((a,b) => new Date(a.published_at) - new Date(b.published_at));
+
+  // ---- headline stats ----
+  const statHtml = `
+    <div class="stat-strip">
+      <div class="stat-cell"><div class="num">${agg.total_issues}</div><div class="label">Issues</div></div>
+      <div class="stat-cell"><div class="num">${agg.word_count.avg.toLocaleString()}</div><div class="label">Avg words</div></div>
+      <div class="stat-cell"><div class="num">${agg.avg_reading_time_minutes}m</div><div class="label">Avg read</div></div>
+      <div class="stat-cell"><div class="num">${(agg.word_count.total/1000).toFixed(0)}k</div><div class="label">Words total</div></div>
+      <div class="stat-cell"><div class="num">${agg.publishing_gaps_days.avg}d</div><div class="label">Avg gap</div></div>
+      <div class="stat-cell"><div class="num">${agg.publishing_gaps_days.max}d</div><div class="label">Longest gap</div></div>
+    </div>`;
+
+  // ---- contact sheet, grouped by year ----
+  const byYear = {};
+  issues.forEach(i => {
+    const y = new Date(i.published_at).getFullYear();
+    (byYear[y] = byYear[y] || []).push(i);
+  });
+  const maxWords = Math.max(...issues.map(i => i.word_count));
+  let sheetHtml = '';
+  Object.keys(byYear).sort().forEach(year => {
+    const frames = byYear[year].map(i => {
+      const isLong = i.word_count > maxWords * 0.6;
+      const title = i.title.replace(/"/g, '&quot;');
+      return `<div class="frame${isLong ? ' long' : ''}">
+        <div class="tooltip">${title}<br>${i.word_count}w · ${i.reading_time_minutes}m</div>
+        <div class="wc">${i.word_count}</div>
+      </div>`;
+    }).join('');
+    sheetHtml += `<div class="year-row">
+      <div class="year-label"><b>${year}</b> · ${byYear[year].length} issues</div>
+      <div class="contact-sheet">${frames}</div>
+    </div>`;
+  });
+
+  // ---- top tags ----
+  const tags = agg.top_tags.filter(([name]) => name !== 'HelloComputer' && name !== 'Newsletter');
+  const maxTagCount = Math.max(...tags.map(([,c]) => c));
+  const tagHtml = tags.map(([name, count]) => `
+    <div class="tag-bar-row">
+      <div class="tname">${name}</div>
+      <div class="tag-bar-track"><div class="tag-bar-fill" style="width:${(count/maxTagCount*100).toFixed(0)}%"></div></div>
+      <div class="tcount">${count}</div>
+    </div>`).join('');
+
+  // ---- word count distribution ----
+  const buckets = [0,0,0,0,0,0]; // <300, 300-600, 600-900, 900-1200, 1200-1600, 1600+
+  const edges = [300,600,900,1200,1600,Infinity];
+  issues.forEach(i => {
+    for (let b=0; b<edges.length; b++) { if (i.word_count < edges[b]) { buckets[b]++; break; } }
+  });
+  const maxBucket = Math.max(...buckets);
+  const distHtml = buckets.map(v => `<div class="dist-bar" style="height:${(v/maxBucket*100).toFixed(0)}%" title="${v} issues"></div>`).join('');
+
+  app.innerHTML = `
+    ${statHtml}
+    <section>
+      <div class="section-head"><h2>Contact sheet — every issue</h2><span class="tag">${issues.length} frames</span></div>
+      ${sheetHtml}
+    </section>
+    <section>
+      <div class="section-head"><h2>Recurring themes</h2><span class="tag">by tag frequency</span></div>
+      <div class="tag-bars">${tagHtml}</div>
+    </section>
+    <section>
+      <div class="section-head"><h2>Issue length</h2><span class="tag">word count spread</span></div>
+      <div class="dist-bars">${distHtml}</div>
+      <div class="dist-labels"><span>&lt;300</span><span>300–600</span><span>600–900</span><span>900–1200</span><span>1200–1600</span><span>1600+</span></div>
+    </section>
+  `;
+
+  footer.style.display = 'block';
+  footer.textContent = 'Generated ' + new Date(agg.generated_at).toLocaleString('en-GB', {dateStyle:'medium', timeStyle:'short'}) + ' · ' + agg.date_range.first.slice(0,10) + ' → ' + agg.date_range.last.slice(0,10);
+}
+
+loadStats();
+</script>
+</body>
+</html>
