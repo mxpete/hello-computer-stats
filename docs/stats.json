@@ -1,38 +1,38 @@
 {
   "aggregates": {
-    "total_issues": 292,
+    "total_issues": 304,
     "date_range": {
       "first": "2019-11-09T18:25:50+00:00",
-      "last": "2026-06-28T14:00:45+01:00"
+      "last": "2026-12-06T14:00:00+00:00"
     },
     "word_count": {
       "min": 110,
       "max": 3685,
-      "avg": 1001,
-      "total": 292372
+      "avg": 1007,
+      "total": 306165
     },
-    "avg_reading_time_minutes": 4.6,
+    "avg_reading_time_minutes": 4.7,
     "publishing_gaps_days": {
-      "avg": 7.8,
+      "avg": 8.0,
       "max": 43,
       "longest_gap_ended": "2026-06-28T14:00:45+01:00"
     },
     "top_tags": [
       [
         "HelloComputer",
-        292
+        304
       ],
       [
         "Autism",
-        82
+        86
       ],
       [
         "anxiety",
-        61
+        62
       ],
       [
         "adhd",
-        33
+        34
       ],
       [
         "non-binary",
@@ -43,23 +43,23 @@
         30
       ],
       [
+        "depression",
+        27
+      ],
+      [
         "swimming",
         26
       ],
       [
-        "depression",
-        26
-      ],
-      [
         "autistic",
-        19
+        21
       ],
       [
         "Newsletter",
         17
       ]
     ],
-    "generated_at": "2026-07-04T13:32:11.047978+00:00"
+    "generated_at": "2026-12-07T11:31:23.228959+00:00"
   },
   "issues": [
     {
@@ -5219,6 +5219,214 @@
       "link_count": 13,
       "image_count": 2,
       "flesch_reading_ease": 76.1
+    },
+    {
+      "id": "6a47c251ea081400016c3487",
+      "title": "Fading Out",
+      "slug": "fading-out",
+      "url": "https://pete.news/hellocomputer/fading-out/",
+      "published_at": "2026-07-05T14:00:19.000+01:00",
+      "word_count": 611,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "Deaf"
+      ],
+      "link_count": 7,
+      "image_count": 2,
+      "flesch_reading_ease": 62.8
+    },
+    {
+      "id": "6a660f1f80c06600015eb7e4",
+      "title": "Liverpool Pride 2026",
+      "slug": "liverpool-pride-2026",
+      "url": "https://pete.news/hellocomputer/liverpool-pride-2026/",
+      "published_at": "2026-07-26T16:38:02.000+01:00",
+      "word_count": 331,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "pride",
+        "Liverpool"
+      ],
+      "link_count": 11,
+      "image_count": 11,
+      "flesch_reading_ease": 71.0
+    },
+    {
+      "id": "6a6cbbb2ee8e9b000177a4eb",
+      "title": "The Only Voice I Can Hear",
+      "slug": "the-only-voice-i-can-hear",
+      "url": "https://pete.news/hellocomputer/the-only-voice-i-can-hear/",
+      "published_at": "2026-08-02T14:00:59.000+01:00",
+      "word_count": 1053,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "Deaf",
+        "depression"
+      ],
+      "link_count": 10,
+      "image_count": 2,
+      "flesch_reading_ease": 67.1
+    },
+    {
+      "id": "6a7b7011c139ac00017b7ae8",
+      "title": "Wirral Pride 2026",
+      "slug": "wirral-pride-2026",
+      "url": "https://pete.news/hellocomputer/wirral-pride-2026/",
+      "published_at": "2026-08-16T14:00:24.000+01:00",
+      "word_count": 223,
+      "reading_time_minutes": 3,
+      "tags": [
+        "HelloComputer",
+        "pride",
+        "photo-essay"
+      ],
+      "link_count": 8,
+      "image_count": 10,
+      "flesch_reading_ease": 80.1
+    },
+    {
+      "id": "6a8703f4ca999000016fa436",
+      "title": "My first adult autistic meltdown",
+      "slug": "my-first-adult-autistic-meltdown",
+      "url": "https://pete.news/hellocomputer/my-first-adult-autistic-meltdown/",
+      "published_at": "2026-08-23T14:00:45.000+01:00",
+      "word_count": 2198,
+      "reading_time_minutes": 10,
+      "tags": [
+        "HelloComputer",
+        "Meltdown",
+        "Autism"
+      ],
+      "link_count": 10,
+      "image_count": 4,
+      "flesch_reading_ease": 72.8
+    },
+    {
+      "id": "6a930852b7e1390001d7ee04",
+      "title": "I felt able in Berlin",
+      "slug": "i-felt-able-in-berlin",
+      "url": "https://pete.news/hellocomputer/i-felt-able-in-berlin/",
+      "published_at": "2026-08-30T14:00:11.000+01:00",
+      "word_count": 2035,
+      "reading_time_minutes": 10,
+      "tags": [
+        "HelloComputer",
+        "travel",
+        "Autism"
+      ],
+      "link_count": 14,
+      "image_count": 12,
+      "flesch_reading_ease": 71.2
+    },
+    {
+      "id": "6a98147713ad2c00019754bc",
+      "title": "AI – Autistic Intermediary",
+      "slug": "ai-autistic-intermediary",
+      "url": "https://pete.news/hellocomputer/ai-autistic-intermediary/",
+      "published_at": "2026-09-06T14:00:45.000+01:00",
+      "word_count": 1405,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "autistic",
+        "ai"
+      ],
+      "link_count": 9,
+      "image_count": 2,
+      "flesch_reading_ease": 67.6
+    },
+    {
+      "id": "6aad3703b60e0700012723af",
+      "title": "When accessibility looks like surveillance",
+      "slug": "when-accessibility-looks-like-surveillance",
+      "url": "https://pete.news/hellocomputer/when-accessibility-looks-like-surveillance/",
+      "published_at": "2026-09-18T15:13:07.000+01:00",
+      "word_count": 1153,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "disability",
+        "Deaf",
+        "Pacing",
+        "Apple Watch"
+      ],
+      "link_count": 11,
+      "image_count": 5,
+      "flesch_reading_ease": 64.0
+    },
+    {
+      "id": "6ab57358b60e070001272462",
+      "title": "My Other Stimulant Is Public Nudity",
+      "slug": "my-other-stimulant-is-public-nudity",
+      "url": "https://pete.news/hellocomputer/my-other-stimulant-is-public-nudity/",
+      "published_at": "2026-10-25T14:00:00.000+00:00",
+      "word_count": 961,
+      "reading_time_minutes": 5,
+      "tags": [
+        "HelloComputer",
+        "skinny dipping",
+        "anxiety",
+        "adhd"
+      ],
+      "link_count": 14,
+      "image_count": 2,
+      "flesch_reading_ease": 71.1
+    },
+    {
+      "id": "6af7369125aad40001c822ca",
+      "title": "Picard",
+      "slug": "picard",
+      "url": "https://pete.news/hellocomputer/picard/",
+      "published_at": "2026-11-15T20:10:02.000+00:00",
+      "word_count": 821,
+      "reading_time_minutes": 4,
+      "tags": [
+        "HelloComputer",
+        "Star Trek",
+        "autistic"
+      ],
+      "link_count": 6,
+      "image_count": 3,
+      "flesch_reading_ease": 72.2
+    },
+    {
+      "id": "6b0b382a4ee93b0001dcebe9",
+      "title": "Access to work granted",
+      "slug": "access-to-work-granted",
+      "url": "https://pete.news/hellocomputer/access-to-work-granted/",
+      "published_at": "2026-11-29T14:00:00.000+00:00",
+      "word_count": 1221,
+      "reading_time_minutes": 6,
+      "tags": [
+        "HelloComputer",
+        "Autism",
+        "Access to Work",
+        "Productivity"
+      ],
+      "link_count": 7,
+      "image_count": 2,
+      "flesch_reading_ease": 71.9
+    },
+    {
+      "id": "6b12d589745cc00001c0b71f",
+      "title": "Claude is the ADHD medication I needed",
+      "slug": "claude-is-the-adhd-medication-i-needed",
+      "url": "https://pete.news/hellocomputer/claude-is-the-adhd-medication-i-needed/",
+      "published_at": "2026-12-06T14:00:00.000+00:00",
+      "word_count": 1781,
+      "reading_time_minutes": 8,
+      "tags": [
+        "HelloComputer",
+        "ai",
+        "Autism",
+        "Productivity"
+      ],
+      "link_count": 9,
+      "image_count": 2,
+      "flesch_reading_ease": 70.6
     }
   ]
 }
